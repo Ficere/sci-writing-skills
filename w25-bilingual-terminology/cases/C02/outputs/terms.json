@@ -1,0 +1,138 @@
+{
+  "schema_version": "writing25-terms@1.0",
+  "library_id": "porous-gas-adsorption-terms",
+  "library_version": "1.0.0",
+  "domain": "材料科学",
+  "subfield": "多孔材料的气体吸附与孔结构表征",
+  "updated_at": "2026-12-17T11:36:19Z",
+  "scope": [
+    "孔尺度与孔径分布",
+    "孔容与表面积",
+    "吸附表征曲线"
+  ],
+  "terms": [
+    {
+      "term_id": "T-POR-001",
+      "zh": "比表面积",
+      "en": "specific surface area",
+      "subfield": "孔容与表面积",
+      "definition": "单位质量固态物质的表面积；BET 法由其单层吸附量换算，包含可被吸附质到达的外表面与内表面。",
+      "usage_boundary": "需注明测定方法、吸附质、温度与脱气条件；BET 法不适用于对测定气体有吸收性的固体。",
+      "aliases": [
+        "BET surface area",
+        "BET比表面积",
+        "BET specific surface area",
+        "SSA"
+      ],
+      "evidence_ids": [
+        "EV-001",
+        "EV-002",
+        "EV-003",
+        "EV-004",
+        "EV-005"
+      ],
+      "status": "collected",
+      "status_reason": "",
+      "first_seen_version": "1.0.0",
+      "last_updated_version": "1.0.0"
+    },
+    {
+      "term_id": "T-POR-002",
+      "zh": "总孔容",
+      "en": "total pore volume",
+      "subfield": "孔容与表面积",
+      "definition": "单位质量多孔固体中可供吸附质进入的孔道总体积；气体吸附法常由接近饱和蒸气压的吸附量按液氮密度换算。",
+      "usage_boundary": "“孔容”是泛称，正式条目写“总孔容”并注明对应的相对压力截点（常取约 p/p0 = 0.95–0.99）；孔容是单位质量孔体积（cm3/g），孔隙率是体积分数，二者不等同；不同压力截点或吸附质得到的值不可直接比较；也不能用总孔容推断某一孔径区间的孔体积。",
+      "aliases": [
+        "孔容",
+        "pore volume",
+        "V_total",
+        "孔体积"
+      ],
+      "evidence_ids": [
+        "EV-006"
+      ],
+      "status": "collected",
+      "status_reason": "",
+      "first_seen_version": "1.0.0",
+      "last_updated_version": "1.0.0"
+    },
+    {
+      "term_id": "T-POR-003",
+      "zh": "孔径分布",
+      "en": "pore size distribution",
+      "subfield": "孔尺度与孔径分布",
+      "definition": "孔体积随孔宽变化的分布，用于描述多孔固体的孔结构。",
+      "usage_boundary": "数值依赖计算方法与等温线分支，不同方法结果不可直接互比。",
+      "aliases": [
+        "pore-size distribution",
+        "PSD"
+      ],
+      "evidence_ids": [
+        "EV-007",
+        "EV-008"
+      ],
+      "status": "collected",
+      "status_reason": "",
+      "first_seen_version": "1.0.0",
+      "last_updated_version": "1.0.0"
+    },
+    {
+      "term_id": "T-POR-004",
+      "zh": "吸附等温线",
+      "en": "adsorption isotherm",
+      "subfield": "吸附表征曲线",
+      "definition": "恒温下吸附量随平衡压力（或相对压力）变化的曲线。",
+      "usage_boundary": "需注明吸附质、温度、预处理条件与压力范围；旧笔记未给出来源。",
+      "aliases": [],
+      "evidence_ids": [
+        "EV-011",
+        "EV-012",
+        "EV-013"
+      ],
+      "status": "collected",
+      "status_reason": "",
+      "legacy_note": "旧笔记：等温线就是吸附曲线，无出处。",
+      "first_seen_version": "1.0.0",
+      "last_updated_version": "1.0.0"
+    },
+    {
+      "term_id": "T-POR-005",
+      "zh": "介孔",
+      "en": "mesopore",
+      "subfield": "孔尺度与孔径分布",
+      "definition": "孔径（孔宽）介于 2 nm 与 50 nm 之间的孔。",
+      "usage_boundary": "旧称“中孔”，本库主条用“介孔”；介孔是孔宽区间概念，“mesoporous material”指以介孔为主的材料，不代表所有孔都在 2–50 nm；BET 法适用于具有 IV 型等温线的介孔固体；孔径分布计算模型需注明。",
+      "aliases": [
+        "mesoporous",
+        "中孔"
+      ],
+      "evidence_ids": [
+        "EV-009",
+        "EV-010"
+      ],
+      "status": "collected",
+      "status_reason": "",
+      "first_seen_version": "1.0.0",
+      "last_updated_version": "1.0.0"
+    },
+    {
+      "term_id": "T-POR-006",
+      "zh": "微孔",
+      "en": "micropore",
+      "subfield": "孔尺度与孔径分布",
+      "definition": "孔径小于 2 nm 的孔。",
+      "usage_boundary": "旧笔记条目，未核对原文出处。",
+      "aliases": [],
+      "evidence_ids": [
+        "EV-014",
+        "EV-015"
+      ],
+      "status": "collected",
+      "status_reason": "",
+      "first_seen_version": "1.0.0",
+      "last_updated_version": "1.0.0"
+    }
+  ],
+  "frozen_at": "2026-12-17"
+}

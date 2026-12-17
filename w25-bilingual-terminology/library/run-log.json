@@ -1,0 +1,120 @@
+{
+  "schema_version": "writing25-runlog@1.0",
+  "library_id": "porous-gas-adsorption-terms",
+  "library_version": "1.1.0",
+  "domain": "材料科学",
+  "subfield": "多孔材料的气体吸附与孔结构表征",
+  "updated_at": "2026-12-17T11:37:03Z",
+  "runs": [
+    {
+      "run_id": "RUN-C02",
+      "case_id": "C02",
+      "mode": "build",
+      "started_at": "2026-12-17T11:30:00Z",
+      "ended_at": "2026-12-17T11:37:00Z",
+      "model": "deepseek-v4.1-flash (DeepSeek Harness desktop agent, model id deepseek-v4.1-flash-1214)",
+      "tools": [
+        "bash",
+        "read",
+        "write",
+        "python3 (stdlib only)"
+      ],
+      "network": "offline_materials_only",
+      "inputs": [
+        "cases/C02/input.json",
+        "cases/C02/brief.json",
+        "cases/C02/materials/sources.json"
+      ],
+      "outputs": [
+        "library/terms.json",
+        "library/pending.json",
+        "library/sources.json",
+        "library/evidence.json",
+        "library/changes.json"
+      ],
+      "commands": [
+        "python3 scripts/read_case.py --input cases/C02/input.json --render-cards",
+        "python3 scripts/mine_candidates.py --sources cases/C02/materials/sources.json --out library/raw/mined-candidates.json",
+        "python3 scripts/finalize.py --library <build-out> --target 6 --version 1.0.0"
+      ],
+      "human_revisions": [],
+      "limitations": [
+        "离线来源包只有摘要/部分条款；未联网检索，未声称已读全文。",
+        "收录 6 条达到公开任务目标；待补证 2 条（等量吸附热、BJH 法）未以推测补齐。",
+        "术语定义为编者归纳，定义本身不是引文；引文只来自 source.excerpts 的原文短摘录。"
+      ]
+    },
+    {
+      "run_id": "RUN-C01",
+      "case_id": "C01",
+      "mode": "audit",
+      "started_at": "2026-12-17T11:37:00Z",
+      "ended_at": "2026-12-17T11:38:00Z",
+      "model": "deepseek-v4.1-flash (DeepSeek Harness desktop agent, model id deepseek-v4.1-flash-1214)",
+      "tools": [
+        "bash",
+        "read",
+        "write",
+        "python3 (stdlib only)"
+      ],
+      "network": "offline_materials_only",
+      "inputs": [
+        "cases/C01/input.json",
+        "cases/C01/legacy/terms.json",
+        "cases/C01/legacy/evidence.json",
+        "cases/C01/fix-plan.json"
+      ],
+      "outputs": [
+        "cases/C01/outputs/terms.json",
+        "cases/C01/outputs/pending.json",
+        "cases/C01/outputs/changes.json",
+        "cases/C01/audit-report.md"
+      ],
+      "commands": [
+        "python3 scripts/audit_library.py --library cases/C01/legacy --out-json cases/C01/audit-report.json --out-md cases/C01/audit-report.md",
+        "python3 scripts/maintain_library.py --library cases/C01/legacy --requests cases/C01/fix-plan.json --outdir cases/C01/outputs --version 1.0.0 --case-id C01 --mode audit"
+      ],
+      "human_revisions": [],
+      "limitations": [
+        "旧表为自备情景材料（v0.9.0，7 行），不作为最终积累成果。",
+        "规则审计只覆盖可机械检查的问题；学术核验仍需人工/第三方复核。",
+        "S-01/S-01B 两个同论文入口在 C01 审计中记为待处理（duplicate_source），在 C03 维护中合并。"
+      ]
+    },
+    {
+      "run_id": "RUN-C03",
+      "case_id": "C03",
+      "mode": "maintain",
+      "started_at": "2026-12-17T11:38:00Z",
+      "ended_at": "2026-12-17T11:40:00Z",
+      "model": "deepseek-v4.1-flash (DeepSeek Harness desktop agent, model id deepseek-v4.1-flash-1214)",
+      "tools": [
+        "bash",
+        "read",
+        "write",
+        "python3 (stdlib only)"
+      ],
+      "network": "offline_materials_only",
+      "inputs": [
+        "cases/C03/input.json",
+        "cases/C03/change-requests.json",
+        "cases/C01/outputs/terms.json"
+      ],
+      "outputs": [
+        "cases/C03/outputs/terms.json",
+        "cases/C03/outputs/pending.json",
+        "cases/C03/outputs/changes.json",
+        "cases/C03/outputs/summary.md"
+      ],
+      "commands": [
+        "python3 scripts/maintain_library.py --library cases/C01/outputs --requests cases/C03/change-requests.json --outdir cases/C03/outputs --version 1.1.0 --case-id C03 --mode maintain --date 2026-12-17"
+      ],
+      "human_revisions": [],
+      "limitations": [
+        "6 项请求均已执行并留痕；'回滞环'经比对并入 '吸附滞后环' 别名，不独立建条。",
+        "来源全文未取得的限制已写入对应 source.access_note；未据此引用正文条款。",
+        "未运行基础 Agent 对照，不声称质量/效率增益；SUBMISSION.md 中如实说明。"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+# Scientific Writing Skills
+
+Reusable Agent Skills for research writing. Each directory is a self-contained
+Skill package (entry point `SKILL.md`, helper scripts, reference docs, an
+accumulated result library, and a `SUBMISSION.md`).
+
+| Skill | Directory | Task |
+|---|---|---|
+| `bilingual-terminology-library` | [`w25-bilingual-terminology`](w25-bilingual-terminology) | Build, audit and maintain a Chinese–English domain terminology library with verbatim quoted evidence, locator, pending table, stable IDs and versioned changes. Frozen public task: porous materials / gas adsorption and pore-structure characterisation. |

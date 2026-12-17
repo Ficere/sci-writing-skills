@@ -1,0 +1,51 @@
+{
+  "schema_version": "writing25-runlog@1.0",
+  "library_id": "porous-gas-adsorption-terms",
+  "library_version": "1.0.0",
+  "domain": "材料科学",
+  "subfield": "多孔材料的气体吸附与孔结构表征",
+  "updated_at": "2026-12-17T11:37:00Z",
+  "runs": [
+    {
+      "run_id": "RUN-C02",
+      "case_id": "C02",
+      "mode": "build",
+      "started_at": "2026-12-17T11:30:00Z",
+      "ended_at": "2026-12-17T11:37:00Z",
+      "model": "deepseek-v4.1-flash (DeepSeek Harness desktop agent, model id deepseek-v4.1-flash-1214)",
+      "tools": [
+        "bash",
+        "read",
+        "write",
+        "python3 (stdlib only)"
+      ],
+      "network": "offline_materials_only",
+      "inputs": [
+        "cases/C02/input.json",
+        "cases/C02/brief.json",
+        "cases/C02/materials/sources.json"
+      ],
+      "outputs": [
+        "terms.json",
+        "pending.json",
+        "sources.json",
+        "evidence.json",
+        "changes.json",
+        "run-log.json",
+        "summary.md"
+      ],
+      "commands": [
+        "python3 scripts/read_case.py --input cases/C02/input.json --render-cards",
+        "python3 scripts/mine_candidates.py --sources cases/C02/materials/sources.json --out candidates.json",
+        "python3 scripts/finalize.py --library <build-out> --target 6 --version 1.0.0"
+      ],
+      "human_revisions": [],
+      "limitations": [
+        "离线来源包只有摘要/部分条款；未联网检索，未声称已读全文。",
+        "收录 6 条达到公开任务目标；待补证 2 条（等量吸附热、BJH 法）未以推测补齐。",
+        "术语定义为编者归纳，不是引文；引文只来自来源卡中的原文短摘录。",
+        "建表产物与 C01 审计后的 v1.0.0 同内容（同一来源与同一收录集）；C02 以空 changes.json 记录“建新表”。"
+      ]
+    }
+  ]
+}

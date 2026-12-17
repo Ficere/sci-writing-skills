@@ -1,0 +1,40 @@
+{
+  "schema_version": "writing25-pending@1.0",
+  "library_id": "porous-gas-adsorption-terms",
+  "library_version": "0.9.0",
+  "domain": "材料科学",
+  "subfield": "多孔材料的气体吸附与孔结构表征",
+  "updated_at": "2026-12-17T11:35:53Z",
+  "terms": [
+    {
+      "term_id": "P-POR-001",
+      "zh": "等量吸附热",
+      "en": "isosteric heat of adsorption",
+      "subfield": "吸附表征曲线",
+      "definition": "",
+      "usage_boundary": "",
+      "aliases": [],
+      "evidence_ids": [],
+      "status": "pending",
+      "status_reason": "missing_source: 旧笔记提到该词，但离线来源包中没有可核验的定义性原文与中英对应。",
+      "first_seen_version": "0.9.0",
+      "last_updated_version": "0.9.0"
+    },
+    {
+      "term_id": "P-POR-002",
+      "zh": "BJH法",
+      "en": "BJH method",
+      "subfield": "孔尺度与孔径分布",
+      "definition": "",
+      "usage_boundary": "",
+      "aliases": [
+        "Barrett-Joyner-Halenda"
+      ],
+      "evidence_ids": [],
+      "status": "pending",
+      "status_reason": "keyword_only: 只在仪器软件菜单/二手描述中见到，未取得原始定义与适用边界。",
+      "first_seen_version": "0.9.0",
+      "last_updated_version": "0.9.0"
+    }
+  ]
+}

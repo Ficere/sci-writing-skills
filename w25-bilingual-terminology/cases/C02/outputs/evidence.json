@@ -1,0 +1,175 @@
+{
+  "schema_version": "writing25-evidence@1.0",
+  "library_id": "porous-gas-adsorption-terms",
+  "library_version": "1.0.0",
+  "domain": "材料科学",
+  "subfield": "多孔材料的气体吸附与孔结构表征",
+  "updated_at": "2026-12-17T11:36:19Z",
+  "evidence": [
+    {
+      "evidence_id": "EV-001",
+      "term_id": "T-POR-001",
+      "source_id": "S-02",
+      "excerpt_id": "EX-03",
+      "quote": "ISO 9277:2010 specifies the determination of the overall specific external and internal surface area of disperse (e.g. nano-powders) or porous solids by measuring the amount of physically adsorbed gas according to the Brunauer, Emmett and Teller (BET) method.",
+      "locator": "Abstract, sentence 1",
+      "support_type": "definition",
+      "concept_note": "ISO 9277 摘要直接界定 BET 法测定的比表面积（含外部与内部表面积）。",
+      "reading_scope": "abstract_only"
+    },
+    {
+      "evidence_id": "EV-002",
+      "term_id": "T-POR-001",
+      "source_id": "S-04",
+      "excerpt_id": "EX-07",
+      "quote": "本标准规定了气体吸附 BET 法测定分散的（例如纳米粉）或多孔的固体物质的整个（见注释）外部和内部通孔的比表面积的方法。",
+      "locator": "第1章 范围，第1段",
+      "support_type": "definition",
+      "concept_note": "国标第1章给出比表面积的测定对象与定义范围。",
+      "reading_scope": "partial_text"
+    },
+    {
+      "evidence_id": "EV-003",
+      "term_id": "T-POR-001",
+      "source_id": "S-04",
+      "excerpt_id": "EX-08",
+      "quote": "比表面积 specific surface area 单位质量固态物质的表面积。",
+      "locator": "第3章 术语和定义",
+      "support_type": "bilingual_mapping",
+      "concept_note": "国标术语条给出中英文规范表达。",
+      "reading_scope": "partial_text"
+    },
+    {
+      "evidence_id": "EV-004",
+      "term_id": "T-POR-001",
+      "source_id": "S-01",
+      "excerpt_id": "EX-01",
+      "quote": "Gas adsorption is an important tool for the characterisation of porous solids and fine powders.",
+      "locator": "Abstract, sentence 1",
+      "support_type": "term_usage",
+      "concept_note": "只说明气体吸附是表征工具，未给出 BET 比表面积的定义或中英对应。",
+      "reading_scope": "abstract_only"
+    },
+    {
+      "evidence_id": "EV-005",
+      "term_id": "T-POR-001",
+      "source_id": "S-01",
+      "excerpt_id": "EX-02",
+      "quote": "The aims of the present document are to clarify and standardise the presentation, nomenclature and methodology associated with the application of physisorption for surface area assessment and pore size analysis and to draw attention to remaining problems in the interpretation of physisorption data.",
+      "locator": "Abstract, sentence 3",
+      "support_type": "term_usage",
+      "concept_note": "提到 surface area assessment 与 pore size analysis，未给 BET 比表面积的界定。",
+      "reading_scope": "abstract_only"
+    },
+    {
+      "evidence_id": "EV-006",
+      "term_id": "T-POR-002",
+      "source_id": "S-05",
+      "excerpt_id": "EX-11",
+      "quote": "它们的表征通常包括测定孔径分布以及总孔容或孔隙率。",
+      "locator": "引言，第2段",
+      "support_type": "term_usage",
+      "concept_note": "引言把总孔容列为孔结构表征内容之一。",
+      "reading_scope": "partial_text"
+    },
+    {
+      "evidence_id": "EV-007",
+      "term_id": "T-POR-003",
+      "source_id": "S-05",
+      "excerpt_id": "EX-13",
+      "quote": "在计算出等温线之后，采用与体积法相同的方案计算孔径分布（见第 14 章）。",
+      "locator": "第13章 等温线类型，13.1 概述（末段）",
+      "support_type": "term_usage",
+      "concept_note": "说明由等温线计算孔径分布。",
+      "reading_scope": "partial_text"
+    },
+    {
+      "evidence_id": "EV-008",
+      "term_id": "T-POR-003",
+      "source_id": "S-03",
+      "excerpt_id": "EX-06",
+      "quote": "we paid particular attention to the issues associated with the determination of pore size distribution; for example, the choice of the correct branch of the hysteresis loop and the network effects.",
+      "locator": "Abstract, paragraph 2",
+      "support_type": "term_usage",
+      "concept_note": "综述摘要指出孔径分布测定中分支选择的问题。",
+      "reading_scope": "abstract_only"
+    },
+    {
+      "evidence_id": "EV-009",
+      "term_id": "T-POR-005",
+      "source_id": "S-06",
+      "excerpt_id": "EX-16",
+      "quote": "3.12 介孔 mesopore 孔径介于2 nm和50 nm之间的孔。",
+      "locator": "第3章 术语和定义 3.12",
+      "support_type": "bilingual_mapping",
+      "concept_note": "国标术语条给出介孔的中英文与孔径区间。",
+      "reading_scope": "partial_text"
+    },
+    {
+      "evidence_id": "EV-010",
+      "term_id": "T-POR-005",
+      "source_id": "S-02",
+      "excerpt_id": "EX-04",
+      "quote": "The BET method is applicable only to adsorption isotherms of type II (disperse, nonporous or macroporous solids) and type IV (mesoporous solids, pore diameter between 2 nm and 50 nm).",
+      "locator": "Abstract, sentence 3",
+      "support_type": "definition",
+      "concept_note": "ISO 摘要把介孔固体限定为孔径 2–50 nm。",
+      "reading_scope": "abstract_only"
+    },
+    {
+      "term_id": "T-POR-004",
+      "source_id": "S-02",
+      "excerpt_id": "EX-04",
+      "quote": "The BET method is applicable only to adsorption isotherms of type II (disperse, nonporous or macroporous solids) and type IV (mesoporous solids, pore diameter between 2 nm and 50 nm).",
+      "locator": "Abstract, sentence 3",
+      "support_type": "term_usage",
+      "concept_note": "ISO 9277 摘要说明 BET 法只适用于 II 型与 IV 型吸附等温线，属于术语使用语境证据。",
+      "reading_scope": "官方标准页摘要（Abstract）；标准正文未取得",
+      "evidence_id": "EV-011"
+    },
+    {
+      "term_id": "T-POR-004",
+      "source_id": "S-04",
+      "excerpt_id": "EX-10",
+      "quote": "BET 法适用于具有Ⅱ型（分散的、无孔或大孔固体）和Ⅳ型（介孔固体、孔径在 2 nm～50 nm 之间）吸附等温线的固态物质。",
+      "locator": "第1章 范围，注",
+      "support_type": "term_usage",
+      "concept_note": "国标第1章注给出 II/IV 型吸附等温线的适用对象。",
+      "reading_scope": "公开预览：第1章 范围、第3章 术语和定义（扫描版 PDF 的公开可读文本）；未逐页核对其余章节",
+      "evidence_id": "EV-012"
+    },
+    {
+      "term_id": "T-POR-004",
+      "source_id": "S-05",
+      "excerpt_id": "EX-12",
+      "quote": "一个典型特征是等温线的吸附分支与等温线的脱附分支不一致，可以观察到迟滞回线。",
+      "locator": "第13章 等温线类型，13.1 概述，IV型等温线",
+      "support_type": "term_usage",
+      "concept_note": "国标 13.1 用“吸附分支/脱附分支”描述等温线，佐证等温线的分支结构。",
+      "reading_scope": "公开预览：引言、第13章 等温线类型（13.1 概述）；第14章未逐条读取",
+      "evidence_id": "EV-013"
+    },
+    {
+      "term_id": "T-POR-006",
+      "source_id": "S-06",
+      "excerpt_id": "EX-17",
+      "quote": "3.13 微孔 micropore 吸附分子可以到达的孔径小于2 nm的孔。",
+      "locator": "第3章 术语和定义 3.13",
+      "support_type": "bilingual_mapping",
+      "concept_note": "国标术语条 3.13 给出微孔的中英文规范表达与孔径边界。",
+      "reading_scope": "公开预览：第3章 术语和定义（3.11 大孔、3.12 介孔、3.13 微孔、孔径条）",
+      "evidence_id": "EV-014"
+    },
+    {
+      "term_id": "T-POR-006",
+      "source_id": "S-07",
+      "excerpt_id": "EX-19",
+      "quote": "GB/T21650的本部分规定了通过低温气体吸附测定微孔材料的微孔体积和比表面积[1]~[7]的方法。",
+      "locator": "标准简介，第1章 范围",
+      "support_type": "term_usage",
+      "concept_note": "GB/T 21650.3 范围说明气体吸附法测微孔材料的微孔体积与比表面积。",
+      "reading_scope": "公开标准简介（第1章 范围）；标准正文未取得",
+      "evidence_id": "EV-015"
+    }
+  ]
+}

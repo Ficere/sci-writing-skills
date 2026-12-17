@@ -1,0 +1,125 @@
+{
+  "schema_version": "writing25-audit@1.0",
+  "library_id": "porous-gas-adsorption-terms",
+  "library_version": "0.9.0",
+  "library_dir": "/Users/dp/Coding/Arena/batch/harbor_sweep/challenge-4ca18f1d/outputs/cases/C01/legacy",
+  "counts": {
+    "error": 6,
+    "warning": 5,
+    "info": 3
+  },
+  "issues": [
+    {
+      "code": "duplicate_term",
+      "severity": "error",
+      "target": "T-POR-001B",
+      "message": "zh 'BET比表面积' is a near-duplicate of T-POR-001 ('比表面积')",
+      "suggestion": "merge the variants into one entry and keep the other form as an alias",
+      "evidence": ""
+    },
+    {
+      "code": "duplicate_term",
+      "severity": "error",
+      "target": "T-POR-001B",
+      "message": "en 'BET specific surface area' is a near-duplicate of T-POR-001 ('specific surface area')",
+      "suggestion": "merge the variants into one entry and keep the other form as an alias",
+      "evidence": ""
+    },
+    {
+      "code": "mapping_suspect",
+      "severity": "error",
+      "target": "T-POR-003",
+      "message": "zh '孔径分布' should map to an English form containing ['size distribution', 'pore size'], got 'pore volume distribution'",
+      "suggestion": "verify the canonical English term against a bilingual source",
+      "evidence": ""
+    },
+    {
+      "code": "no_evidence",
+      "severity": "error",
+      "target": "T-POR-004",
+      "message": "no evidence attached",
+      "suggestion": "attach verbatim excerpts with source+locator, or move to pending with a reason",
+      "evidence": ""
+    },
+    {
+      "code": "no_evidence",
+      "severity": "error",
+      "target": "T-POR-006",
+      "message": "no evidence attached",
+      "suggestion": "attach verbatim excerpts with source+locator, or move to pending with a reason",
+      "evidence": ""
+    },
+    {
+      "code": "unit_suspect",
+      "severity": "error",
+      "target": "T-POR-005",
+      "message": "pore-size thresholds use μm where nm is expected (2 nm / 50 nm)",
+      "suggestion": "check the threshold unit against the standard source",
+      "evidence": ""
+    },
+    {
+      "code": "duplicate_source",
+      "severity": "warning",
+      "target": "S-01B",
+      "message": "same work as S-01 (key='doi:10.1515/pac-2014-1117')",
+      "suggestion": "merge the two entry points into one source_id with alt_urls and re-point evidence",
+      "evidence": ""
+    },
+    {
+      "code": "duplicate_source",
+      "severity": "warning",
+      "target": "S-01B",
+      "message": "same work as S-01 (key='physisorption of gases, with special reference to the evaluation of surface area and pore size distribution')",
+      "suggestion": "merge the two entry points into one source_id with alt_urls and re-point evidence",
+      "evidence": ""
+    },
+    {
+      "code": "keyword_only",
+      "severity": "warning",
+      "target": "T-POR-001B",
+      "message": "all evidence is term_usage and the term itself is not in the quoted text",
+      "suggestion": "find a definition or bilingual-mapping excerpt; otherwise pending",
+      "evidence": ""
+    },
+    {
+      "code": "missing_boundary",
+      "severity": "warning",
+      "target": "P-POR-001",
+      "message": "usage_boundary is empty",
+      "suggestion": "state when the term applies and when it must not be used",
+      "evidence": ""
+    },
+    {
+      "code": "missing_boundary",
+      "severity": "warning",
+      "target": "P-POR-002",
+      "message": "usage_boundary is empty",
+      "suggestion": "state when the term applies and when it must not be used",
+      "evidence": ""
+    },
+    {
+      "code": "no_definition_evidence",
+      "severity": "info",
+      "target": "T-POR-001B",
+      "message": "only term_usage excerpts; no definition/bilingual mapping evidence",
+      "suggestion": "add a definition or standard term entry if available",
+      "evidence": ""
+    },
+    {
+      "code": "no_definition_evidence",
+      "severity": "info",
+      "target": "T-POR-002",
+      "message": "only term_usage excerpts; no definition/bilingual mapping evidence",
+      "suggestion": "add a definition or standard term entry if available",
+      "evidence": ""
+    },
+    {
+      "code": "no_definition_evidence",
+      "severity": "info",
+      "target": "T-POR-003",
+      "message": "only term_usage excerpts; no definition/bilingual mapping evidence",
+      "suggestion": "add a definition or standard term entry if available",
+      "evidence": ""
+    }
+  ]
+}

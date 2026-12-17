@@ -1,0 +1,198 @@
+{
+  "schema_version": "writing25-candidates@1.0",
+  "note": "启发式候选，仅为线索；收录前必须逐条核对原文与概念边界，keyword_hint 不能当作定义。",
+  "count": 23,
+  "candidates": [
+    {
+      "kind": "definition_hint",
+      "quote": "ISO 9277:2010 specifies the determination of the overall specific external and internal surface area of disperse (e.g. nano-powders) or porous solids by measuri",
+      "source_id": "S-02",
+      "excerpt_id": "EX-03",
+      "locator": "Abstract, sentence 1",
+      "needs_review": true
+    },
+    {
+      "kind": "keyword_hint",
+      "token": "ISO",
+      "source_id": "S-02",
+      "excerpt_id": "EX-03",
+      "locator": "Abstract, sentence 1",
+      "needs_review": true
+    },
+    {
+      "kind": "keyword_hint",
+      "token": "BET",
+      "source_id": "S-02",
+      "excerpt_id": "EX-03",
+      "locator": "Abstract, sentence 1",
+      "needs_review": true
+    },
+    {
+      "kind": "keyword_hint",
+      "token": "BET",
+      "source_id": "S-02",
+      "excerpt_id": "EX-04",
+      "locator": "Abstract, sentence 3",
+      "needs_review": true
+    },
+    {
+      "kind": "keyword_hint",
+      "token": "II",
+      "source_id": "S-02",
+      "excerpt_id": "EX-04",
+      "locator": "Abstract, sentence 3",
+      "needs_review": true
+    },
+    {
+      "kind": "keyword_hint",
+      "token": "IV",
+      "source_id": "S-02",
+      "excerpt_id": "EX-04",
+      "locator": "Abstract, sentence 3",
+      "needs_review": true
+    },
+    {
+      "kind": "bilingual_pair",
+      "zh": "本标准规定了气体吸附",
+      "en": "BET",
+      "source_id": "S-04",
+      "excerpt_id": "EX-07",
+      "locator": "第1章 范围，第1段",
+      "needs_review": true
+    },
+    {
+      "kind": "keyword_hint",
+      "token": "BET",
+      "source_id": "S-04",
+      "excerpt_id": "EX-07",
+      "locator": "第1章 范围，第1段",
+      "needs_review": true
+    },
+    {
+      "kind": "bilingual_pair",
+      "zh": "比表面积",
+      "en": "specific surface area",
+      "source_id": "S-04",
+      "excerpt_id": "EX-08",
+      "locator": "第3章 术语和定义",
+      "needs_review": true
+    },
+    {
+      "kind": "definition_hint",
+      "quote": "比表面积 specific surface area 单位质量固态物质的表面积。",
+      "source_id": "S-04",
+      "excerpt_id": "EX-08",
+      "locator": "第3章 术语和定义",
+      "needs_review": true
+    },
+    {
+      "kind": "bilingual_pair",
+      "zh": "吸附",
+      "en": "adsorption",
+      "source_id": "S-04",
+      "excerpt_id": "EX-09",
+      "locator": "第3章 术语和定义",
+      "needs_review": true
+    },
+    {
+      "kind": "definition_hint",
+      "quote": "BET 法适用于具有Ⅱ型（分散的、无孔或大孔固体）和Ⅳ型（介孔固体、孔径在 2 nm～50 nm 之间）吸附等温线的固态物质。",
+      "source_id": "S-04",
+      "excerpt_id": "EX-10",
+      "locator": "第1章 范围，注",
+      "needs_review": true
+    },
+    {
+      "kind": "keyword_hint",
+      "token": "BET",
+      "source_id": "S-04",
+      "excerpt_id": "EX-10",
+      "locator": "第1章 范围，注",
+      "needs_review": true
+    },
+    {
+      "kind": "definition_hint",
+      "quote": "它们的表征通常包括测定孔径分布以及总孔容或孔隙率。",
+      "source_id": "S-05",
+      "excerpt_id": "EX-11",
+      "locator": "引言，第2段",
+      "needs_review": true
+    },
+    {
+      "kind": "bilingual_pair",
+      "zh": "大孔",
+      "en": "macropore",
+      "source_id": "S-06",
+      "excerpt_id": "EX-15",
+      "locator": "第3章 术语和定义 3.11",
+      "needs_review": true
+    },
+    {
+      "kind": "definition_hint",
+      "quote": "3.11 大孔 macropore 孔径大于 50 nm的孔。",
+      "source_id": "S-06",
+      "excerpt_id": "EX-15",
+      "locator": "第3章 术语和定义 3.11",
+      "needs_review": true
+    },
+    {
+      "kind": "bilingual_pair",
+      "zh": "介孔",
+      "en": "mesopore",
+      "source_id": "S-06",
+      "excerpt_id": "EX-16",
+      "locator": "第3章 术语和定义 3.12",
+      "needs_review": true
+    },
+    {
+      "kind": "definition_hint",
+      "quote": "3.12 介孔 mesopore 孔径介于2 nm和50 nm之间的孔。",
+      "source_id": "S-06",
+      "excerpt_id": "EX-16",
+      "locator": "第3章 术语和定义 3.12",
+      "needs_review": true
+    },
+    {
+      "kind": "bilingual_pair",
+      "zh": "微孔",
+      "en": "micropore",
+      "source_id": "S-06",
+      "excerpt_id": "EX-17",
+      "locator": "第3章 术语和定义 3.13",
+      "needs_review": true
+    },
+    {
+      "kind": "definition_hint",
+      "quote": "3.13 微孔 micropore 吸附分子可以到达的孔径小于2 nm的孔。",
+      "source_id": "S-06",
+      "excerpt_id": "EX-17",
+      "locator": "第3章 术语和定义 3.13",
+      "needs_review": true
+    },
+    {
+      "kind": "bilingual_pair",
+      "zh": "孔径",
+      "en": "pore size",
+      "source_id": "S-06",
+      "excerpt_id": "EX-18",
+      "locator": "第3章 术语和定义，孔径条",
+      "needs_review": true
+    },
+    {
+      "kind": "keyword_hint",
+      "token": "GB",
+      "source_id": "S-07",
+      "excerpt_id": "EX-19",
+      "locator": "标准简介，第1章 范围",
+      "needs_review": true
+    },
+    {
+      "kind": "definition_hint",
+      "quote": "本部分适用于IUPAC 分类的Ⅰ、Ⅱ、Ⅳ 或Ⅵ 型等温线（见GB/T21650.2—2008 中的图1 和ISO9277:1995），本部分不适用于化学吸附或吸收。",
+      "source_id": "S-07",
+      "excerpt_id": "EX-20",
+      "locator": "标准简介，第1章 范围",
+      "needs_review": true
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "schema_version": "writing25-runlog@1.0",
+  "library_id": "porous-gas-adsorption-terms",
+  "library_version": "1.0.0",
+  "domain": "材料科学",
+  "subfield": "多孔材料的气体吸附与孔结构表征",
+  "updated_at": "2026-12-17T11:37:03Z",
+  "runs": [
+    {
+      "run_id": "RUN-C01",
+      "case_id": "C01",
+      "mode": "audit",
+      "started_at": "2026-12-17T11:37:00Z",
+      "ended_at": "2026-12-17T11:38:00Z",
+      "model": "deepseek-v4.1-flash (DeepSeek Harness desktop agent, model id deepseek-v4.1-flash-1214)",
+      "tools": [
+        "bash",
+        "read",
+        "write",
+        "python3 (stdlib only)"
+      ],
+      "network": "offline_materials_only",
+      "inputs": [
+        "cases/C01/input.json",
+        "cases/C01/legacy/terms.json",
+        "cases/C01/legacy/evidence.json",
+        "cases/C01/fix-plan.json"
+      ],
+      "outputs": [
+        "cases/C01/outputs/terms.json",
+        "cases/C01/outputs/pending.json",
+        "cases/C01/outputs/changes.json",
+        "cases/C01/audit-report.md"
+      ],
+      "commands": [
+        "python3 scripts/audit_library.py --library cases/C01/legacy --out-json cases/C01/audit-report.json --out-md cases/C01/audit-report.md",
+        "python3 scripts/maintain_library.py --library cases/C01/legacy --requests cases/C01/fix-plan.json --outdir cases/C01/outputs --version 1.0.0 --case-id C01 --mode audit"
+      ],
+      "human_revisions": [],
+      "limitations": [
+        "旧表为自备情景材料（v0.9.0，7 行），不作为最终积累成果。",
+        "规则审计只覆盖可机械检查的问题；学术核验仍需人工/第三方复核。",
+        "S-01/S-01B 两个同论文入口在 C01 审计中记为待处理（duplicate_source），在 C03 维护中合并。"
+      ]
+    }
+  ]
+}

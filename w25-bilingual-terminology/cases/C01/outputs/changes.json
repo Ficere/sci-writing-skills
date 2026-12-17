@@ -1,0 +1,393 @@
+{
+  "schema_version": "writing25-changes@1.0",
+  "library_id": "porous-gas-adsorption-terms",
+  "library_version": "1.0.0",
+  "domain": "材料科学",
+  "subfield": "多孔材料的气体吸附与孔结构表征",
+  "updated_at": "2026-12-17T11:36:19Z",
+  "changes": [
+    {
+      "change_id": "CH-001",
+      "date": "2026-12-17",
+      "type": "merge",
+      "term_id": "T-POR-001",
+      "related_term_ids": [
+        "T-POR-001B"
+      ],
+      "before": {
+        "term_id": "T-POR-001B",
+        "zh": "BET比表面积",
+        "en": "BET specific surface area",
+        "aliases": []
+      },
+      "after": {
+        "into": "T-POR-001",
+        "aliases_added": [
+          "BET比表面积",
+          "BET specific surface area"
+        ]
+      },
+      "reason": "[C01-1] 同一概念的不同称法（BET 只是测定模型）；保留 T-POR-001，T-POR-001B 作为别名与旧 ID 去向记录。",
+      "evidence_ids": [
+        "EV-001",
+        "EV-003"
+      ],
+      "actor": "agent",
+      "evidence": ""
+    },
+    {
+      "change_id": "CH-002",
+      "date": "2026-12-17",
+      "type": "modify",
+      "term_id": "T-POR-003",
+      "related_term_ids": [],
+      "before": {
+        "en": "pore volume distribution"
+      },
+      "after": {
+        "en": "pore size distribution"
+      },
+      "reason": "[C01-2] 原英文 pore volume distribution 与“孔径分布”不对应；国标与综述摘要均用 pore size distribution / pore size analysis。",
+      "evidence_ids": [
+        "EV-008"
+      ],
+      "actor": "agent",
+      "evidence": ""
+    },
+    {
+      "change_id": "CH-003",
+      "date": "2026-12-17",
+      "type": "alias_add",
+      "term_id": "T-POR-003",
+      "related_term_ids": [],
+      "before": {
+        "aliases": []
+      },
+      "after": {
+        "aliases": [
+          "pore-size distribution",
+          "PSD"
+        ]
+      },
+      "reason": "[C01-2] 连字符变体，便于检索。",
+      "evidence_ids": [],
+      "actor": "agent",
+      "evidence": ""
+    },
+    {
+      "change_id": "CH-004",
+      "date": "2026-12-17",
+      "type": "alias_add",
+      "term_id": "T-POR-003",
+      "related_term_ids": [],
+      "before": {
+        "aliases": [
+          "pore-size distribution"
+        ]
+      },
+      "after": {
+        "aliases": [
+          "pore-size distribution",
+          "PSD"
+        ]
+      },
+      "reason": "[C01-2] 领域常用缩写，作为别名不单独建条。",
+      "evidence_ids": [],
+      "actor": "agent",
+      "evidence": ""
+    },
+    {
+      "change_id": "CH-005",
+      "date": "2026-12-17",
+      "type": "modify",
+      "term_id": "T-POR-005",
+      "related_term_ids": [],
+      "before": {
+        "definition": "孔径介于 2 和 50 μm 之间的孔。"
+      },
+      "after": {
+        "definition": "孔径（孔宽）介于 2 nm 与 50 nm 之间的孔。"
+      },
+      "reason": "[C01-3] 原值 2–50 μm 与国标 3.12（2 nm 和 50 nm）及 ISO 9277 摘要（2 nm–50 nm）不一致，系单位错误。",
+      "evidence_ids": [
+        "EV-009",
+        "EV-010"
+      ],
+      "actor": "agent",
+      "evidence": ""
+    },
+    {
+      "change_id": "CH-006",
+      "date": "2026-12-17",
+      "type": "modify",
+      "term_id": "T-POR-005",
+      "related_term_ids": [],
+      "before": {
+        "usage_boundary": "旧称中孔。"
+      },
+      "after": {
+        "usage_boundary": "旧称“中孔”，本库主条用“介孔”；介孔是孔宽区间概念，“mesoporous material”指以介孔为主的材料，不代表所有孔都在 2–50 nm；BET 法适用于具有 IV 型等温线的介孔固体；孔径分布计算模型需注明。"
+      },
+      "reason": "[C01-3] 补齐使用边界并保留旧称作为检索线索。",
+      "evidence_ids": [],
+      "actor": "agent",
+      "evidence": ""
+    },
+    {
+      "change_id": "CH-007",
+      "date": "2026-12-17",
+      "type": "alias_add",
+      "term_id": "T-POR-005",
+      "related_term_ids": [],
+      "before": {
+        "aliases": [
+          "mesoporous"
+        ]
+      },
+      "after": {
+        "aliases": [
+          "mesoporous",
+          "中孔"
+        ]
+      },
+      "reason": "[C01-3] 旧译名，作为别名保留。",
+      "evidence_ids": [],
+      "actor": "agent",
+      "evidence": ""
+    },
+    {
+      "change_id": "CH-008",
+      "date": "2026-12-17",
+      "type": "evidence_add",
+      "term_id": "T-POR-004",
+      "related_term_ids": [],
+      "before": null,
+      "after": {
+        "evidence_id": "EV-011",
+        "term_id": "T-POR-004",
+        "source_id": "S-02",
+        "quote": "The BET method is applicable only to adsorption isotherms of type II (disperse, nonporous or macroporous solids) and type IV (mesoporous solids, pore diameter between 2 nm and 50 nm).",
+        "locator": "Abstract, sentence 3",
+        "support_type": "term_usage"
+      },
+      "reason": "[C01-4] ISO 9277 摘要说明 BET 法只适用于 II 型与 IV 型吸附等温线，属于术语使用语境证据。",
+      "evidence_ids": [
+        "EV-011"
+      ],
+      "actor": "agent",
+      "evidence": ""
+    },
+    {
+      "change_id": "CH-009",
+      "date": "2026-12-17",
+      "type": "evidence_add",
+      "term_id": "T-POR-004",
+      "related_term_ids": [],
+      "before": null,
+      "after": {
+        "evidence_id": "EV-012",
+        "term_id": "T-POR-004",
+        "source_id": "S-04",
+        "quote": "BET 法适用于具有Ⅱ型（分散的、无孔或大孔固体）和Ⅳ型（介孔固体、孔径在 2 nm～50 nm 之间）吸附等温线的固态物质。",
+        "locator": "第1章 范围，注",
+        "support_type": "term_usage"
+      },
+      "reason": "[C01-4] 国标第1章注给出 II/IV 型吸附等温线的适用对象。",
+      "evidence_ids": [
+        "EV-012"
+      ],
+      "actor": "agent",
+      "evidence": ""
+    },
+    {
+      "change_id": "CH-010",
+      "date": "2026-12-17",
+      "type": "evidence_add",
+      "term_id": "T-POR-004",
+      "related_term_ids": [],
+      "before": null,
+      "after": {
+        "evidence_id": "EV-013",
+        "term_id": "T-POR-004",
+        "source_id": "S-05",
+        "quote": "一个典型特征是等温线的吸附分支与等温线的脱附分支不一致，可以观察到迟滞回线。",
+        "locator": "第13章 等温线类型，13.1 概述，IV型等温线",
+        "support_type": "term_usage"
+      },
+      "reason": "[C01-4] 国标 13.1 用“吸附分支/脱附分支”描述等温线，佐证等温线的分支结构。",
+      "evidence_ids": [
+        "EV-013"
+      ],
+      "actor": "agent",
+      "evidence": ""
+    },
+    {
+      "change_id": "CH-011",
+      "date": "2026-12-17",
+      "type": "evidence_add",
+      "term_id": "T-POR-006",
+      "related_term_ids": [],
+      "before": null,
+      "after": {
+        "evidence_id": "EV-014",
+        "term_id": "T-POR-006",
+        "source_id": "S-06",
+        "quote": "3.13 微孔 micropore 吸附分子可以到达的孔径小于2 nm的孔。",
+        "locator": "第3章 术语和定义 3.13",
+        "support_type": "bilingual_mapping"
+      },
+      "reason": "[C01-5] 国标术语条 3.13 给出微孔的中英文规范表达与孔径边界。",
+      "evidence_ids": [
+        "EV-014"
+      ],
+      "actor": "agent",
+      "evidence": ""
+    },
+    {
+      "change_id": "CH-012",
+      "date": "2026-12-17",
+      "type": "evidence_add",
+      "term_id": "T-POR-006",
+      "related_term_ids": [],
+      "before": null,
+      "after": {
+        "evidence_id": "EV-015",
+        "term_id": "T-POR-006",
+        "source_id": "S-07",
+        "quote": "GB/T21650的本部分规定了通过低温气体吸附测定微孔材料的微孔体积和比表面积[1]~[7]的方法。",
+        "locator": "标准简介，第1章 范围",
+        "support_type": "term_usage"
+      },
+      "reason": "[C01-5] GB/T 21650.3 范围说明气体吸附法测微孔材料的微孔体积与比表面积。",
+      "evidence_ids": [
+        "EV-015"
+      ],
+      "actor": "agent",
+      "evidence": ""
+    },
+    {
+      "change_id": "CH-013",
+      "date": "2026-12-17",
+      "type": "modify",
+      "term_id": "T-POR-002",
+      "related_term_ids": [],
+      "before": {
+        "zh": "孔容"
+      },
+      "after": {
+        "zh": "总孔容"
+      },
+      "reason": "[C01-6] 国标引言用“总孔容”；“孔容”保留为别名，避免把“孔容”误当孔隙率。",
+      "evidence_ids": [
+        "EV-006"
+      ],
+      "actor": "agent",
+      "evidence": ""
+    },
+    {
+      "change_id": "CH-014",
+      "date": "2026-12-17",
+      "type": "modify",
+      "term_id": "T-POR-002",
+      "related_term_ids": [],
+      "before": {
+        "en": "pore volume"
+      },
+      "after": {
+        "en": "total pore volume"
+      },
+      "reason": "[C01-6] 与中文“总孔容”对应；pore volume 作为别名。",
+      "evidence_ids": [
+        "EV-006"
+      ],
+      "actor": "agent",
+      "evidence": ""
+    },
+    {
+      "change_id": "CH-015",
+      "date": "2026-12-17",
+      "type": "modify",
+      "term_id": "T-POR-002",
+      "related_term_ids": [],
+      "before": {
+        "definition": "单位质量多孔固体的孔体积。"
+      },
+      "after": {
+        "definition": "单位质量多孔固体中可供吸附质进入的孔道总体积；气体吸附法常由接近饱和蒸气压的吸附量按液氮密度换算。"
+      },
+      "reason": "[C01-6] 原定义未说明测定/换算方式；按国标“测定孔径分布以及总孔容或孔隙率”的表述细化。",
+      "evidence_ids": [
+        "EV-006"
+      ],
+      "actor": "agent",
+      "evidence": ""
+    },
+    {
+      "change_id": "CH-016",
+      "date": "2026-12-17",
+      "type": "modify",
+      "term_id": "T-POR-002",
+      "related_term_ids": [],
+      "before": {
+        "usage_boundary": "孔容等同于孔隙率，可直接与文献值比较。"
+      },
+      "after": {
+        "usage_boundary": "“孔容”是泛称，正式条目写“总孔容”并注明对应的相对压力截点（常取约 p/p0 = 0.95–0.99）；孔容是单位质量孔体积（cm3/g），孔隙率是体积分数，二者不等同；不同压力截点或吸附质得到的值不可直接比较；也不能用总孔容推断某一孔径区间的孔体积。"
+      },
+      "reason": "[C01-6] 原边界“孔容等同于孔隙率，可直接与文献值比较”错误，改为明确适用与不可比条件。",
+      "evidence_ids": [
+        "EV-006"
+      ],
+      "actor": "agent",
+      "evidence": ""
+    },
+    {
+      "change_id": "CH-017",
+      "date": "2026-12-17",
+      "type": "modify",
+      "term_id": "T-POR-002",
+      "related_term_ids": [],
+      "before": {
+        "aliases": []
+      },
+      "after": {
+        "aliases": [
+          "孔容",
+          "pore volume",
+          "V_total",
+          "孔体积"
+        ]
+      },
+      "reason": "[C01-6] 保留通用泛称与符号作为检索别名。",
+      "evidence_ids": [],
+      "actor": "agent",
+      "evidence": ""
+    },
+    {
+      "change_id": "CH-018",
+      "date": "2026-12-17",
+      "type": "alias_add",
+      "term_id": "T-POR-001",
+      "related_term_ids": [],
+      "before": {
+        "aliases": [
+          "BET surface area",
+          "BET比表面积",
+          "BET specific surface area"
+        ]
+      },
+      "after": {
+        "aliases": [
+          "BET surface area",
+          "BET比表面积",
+          "BET specific surface area",
+          "SSA"
+        ]
+      },
+      "reason": "[C01-7] 领域常用缩写。",
+      "evidence_ids": [],
+      "actor": "agent",
+      "evidence": ""
+    }
+  ]
+}
