@@ -7,3 +7,5 @@ accumulated result library, and a `SUBMISSION.md`).
 | Skill | Directory | Task |
 |---|---|---|
 | `bilingual-terminology-library` | [`w25-bilingual-terminology`](w25-bilingual-terminology) | Build, audit and maintain a Chinese–English domain terminology library with verbatim quoted evidence, locator, pending table, stable IDs and versioned changes. Frozen public task: porous materials / gas adsorption and pore-structure characterisation. |
+| `defensive-language-pruning` | [`w26-defensive-pruning`](w26-defensive-pruning) | Revise a finished manuscript discussion to remove unsupported doubts, inflated-then-retracted claims and boilerplate hedging while preserving numbers, negative results, design boundaries and authorised text; outputs a complete revision + material-grounded change log. |
+
