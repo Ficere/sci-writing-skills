@@ -1,0 +1,32 @@
+{
+  "schema": "format-plan/v1",
+  "case_id": "REPLACE-WITH-case.json.case_id",
+  "output_name": "manuscript_formatted.docx",
+  "role_overrides": {
+    "p0002": "subtitle"
+  },
+  "caption_positions": {
+    "table": "above",
+    "figure": "below"
+  },
+  "table_style": "Table Grid",
+  "three_line_table": true,
+  "allowed_edits": [
+    {
+      "paragraph_match": "Running title",
+      "from": "Running title: Fed-batch CFPS",
+      "to": "Running title: Fed-batch CFPS at bench scale",
+      "reason": "Only if the task explicitly authorises this text change; otherwise leave allowed_edits empty."
+    }
+  ],
+  "change_log": [
+    {"action": "Mapped manuscript Heading 1/2 to the template Heading 1/2 styles", "reason": "style-bound hierarchy"},
+    {"action": "Moved table caption above the table and figure caption below the figure", "reason": "template caption positions"}
+  ],
+  "limitations": [
+    "List real limits (e.g. template has a cover-page section that is not replicated; manuscript sections collapsed)."
+  ],
+  "uncertainties": [
+    "List unresolved items and manual confirmations (e.g. fields needing a Word refresh, missing fonts)."
+  ]
+}

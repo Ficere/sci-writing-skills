@@ -1,0 +1,888 @@
+{
+  "ok": true,
+  "output": "/tmp/fmt-selfcheck/work/formatted.docx",
+  "results": [
+    {
+      "id": "page.size",
+      "aspect": "page",
+      "expected": {
+        "width_cm": 21.001,
+        "height_cm": 29.7,
+        "orientation": "portrait"
+      },
+      "actual": {
+        "width_cm": 21.001,
+        "height_cm": 29.7,
+        "orientation": "portrait"
+      },
+      "status": "pass",
+      "locator": "sectPr/pgSz",
+      "notes": ""
+    },
+    {
+      "id": "page.margins",
+      "aspect": "page",
+      "expected": {
+        "top_cm": 2.499,
+        "bottom_cm": 2.499,
+        "left_cm": 3.0,
+        "right_cm": 2.499
+      },
+      "actual": {
+        "top_cm": 2.499,
+        "bottom_cm": 2.499,
+        "left_cm": 3.0,
+        "right_cm": 2.499
+      },
+      "status": "pass",
+      "locator": "sectPr/pgMar",
+      "notes": ""
+    },
+    {
+      "id": "page.columns",
+      "aspect": "page",
+      "expected": {
+        "columns": 1,
+        "space_cm": 1.27
+      },
+      "actual": {
+        "columns": 1,
+        "space_cm": 1.27
+      },
+      "status": "pass",
+      "locator": "sectPr/cols",
+      "notes": ""
+    },
+    {
+      "id": "style.Normal.font",
+      "aspect": "style:font_ascii",
+      "expected": "Times New Roman",
+      "actual": "Times New Roman",
+      "status": "pass",
+      "locator": "styles.xml:Normal/font_ascii",
+      "notes": ""
+    },
+    {
+      "id": "style.Normal.font_eastasia",
+      "aspect": "style:font_eastasia",
+      "expected": "Times New Roman",
+      "actual": "Times New Roman",
+      "status": "pass",
+      "locator": "styles.xml:Normal/font_eastasia",
+      "notes": ""
+    },
+    {
+      "id": "style.Normal.size",
+      "aspect": "style:size_pt",
+      "expected": 11.0,
+      "actual": 11.0,
+      "status": "pass",
+      "locator": "styles.xml:Normal/size_pt",
+      "notes": ""
+    },
+    {
+      "id": "style.Normal.line_spacing",
+      "aspect": "style:line_spacing_multiple",
+      "expected": 1.5,
+      "actual": 1.5,
+      "status": "pass",
+      "locator": "styles.xml:Normal/line_spacing_multiple",
+      "notes": ""
+    },
+    {
+      "id": "style.Normal.space_after",
+      "aspect": "style:space_after_pt",
+      "expected": 6.0,
+      "actual": 6.0,
+      "status": "pass",
+      "locator": "styles.xml:Normal/space_after_pt",
+      "notes": ""
+    },
+    {
+      "id": "style.Normal.first_line_indent",
+      "aspect": "style:first_line_indent_cm",
+      "expected": 0.741,
+      "actual": 0.741,
+      "status": "pass",
+      "locator": "styles.xml:Normal/first_line_indent_cm",
+      "notes": ""
+    },
+    {
+      "id": "style.Heading1.font",
+      "aspect": "style:font_ascii",
+      "expected": "Times New Roman",
+      "actual": "Times New Roman",
+      "status": "pass",
+      "locator": "styles.xml:Heading1/font_ascii",
+      "notes": ""
+    },
+    {
+      "id": "style.Heading1.size",
+      "aspect": "style:size_pt",
+      "expected": 16.0,
+      "actual": 16.0,
+      "status": "pass",
+      "locator": "styles.xml:Heading1/size_pt",
+      "notes": ""
+    },
+    {
+      "id": "style.Heading1.bold",
+      "aspect": "style:bold",
+      "expected": true,
+      "actual": true,
+      "status": "pass",
+      "locator": "styles.xml:Heading1/bold",
+      "notes": ""
+    },
+    {
+      "id": "style.Heading1.italic",
+      "aspect": "style:italic",
+      "expected": false,
+      "actual": false,
+      "status": "pass",
+      "locator": "styles.xml:Heading1/italic",
+      "notes": ""
+    },
+    {
+      "id": "style.Heading1.color",
+      "aspect": "style:color",
+      "expected": "000000",
+      "actual": "000000",
+      "status": "pass",
+      "locator": "styles.xml:Heading1/color",
+      "notes": ""
+    },
+    {
+      "id": "style.Heading1.space_before",
+      "aspect": "style:space_before_pt",
+      "expected": 12.0,
+      "actual": 12.0,
+      "status": "pass",
+      "locator": "styles.xml:Heading1/space_before_pt",
+      "notes": ""
+    },
+    {
+      "id": "style.Heading1.space_after",
+      "aspect": "style:space_after_pt",
+      "expected": 6.0,
+      "actual": 6.0,
+      "status": "pass",
+      "locator": "styles.xml:Heading1/space_after_pt",
+      "notes": ""
+    },
+    {
+      "id": "style.Heading1.keep_with_next",
+      "aspect": "style:keep_with_next",
+      "expected": true,
+      "actual": true,
+      "status": "pass",
+      "locator": "styles.xml:Heading1/keep_with_next",
+      "notes": ""
+    },
+    {
+      "id": "style.Heading1.outline_level",
+      "aspect": "style:outline_level",
+      "expected": 1,
+      "actual": 1,
+      "status": "pass",
+      "locator": "styles.xml:Heading1/outline_level",
+      "notes": ""
+    },
+    {
+      "id": "heading.level1.style",
+      "aspect": "heading_mapping",
+      "expected": "Heading1",
+      "actual": {
+        "style": "Heading1",
+        "exists": true,
+        "used": 5
+      },
+      "status": "pass",
+      "locator": "styles.xml:Heading1",
+      "notes": ""
+    },
+    {
+      "id": "style.Heading2.font",
+      "aspect": "style:font_ascii",
+      "expected": "Times New Roman",
+      "actual": "Times New Roman",
+      "status": "pass",
+      "locator": "styles.xml:Heading2/font_ascii",
+      "notes": ""
+    },
+    {
+      "id": "style.Heading2.size",
+      "aspect": "style:size_pt",
+      "expected": 14.0,
+      "actual": 14.0,
+      "status": "pass",
+      "locator": "styles.xml:Heading2/size_pt",
+      "notes": ""
+    },
+    {
+      "id": "style.Heading2.bold",
+      "aspect": "style:bold",
+      "expected": true,
+      "actual": true,
+      "status": "pass",
+      "locator": "styles.xml:Heading2/bold",
+      "notes": ""
+    },
+    {
+      "id": "style.Heading2.italic",
+      "aspect": "style:italic",
+      "expected": false,
+      "actual": false,
+      "status": "pass",
+      "locator": "styles.xml:Heading2/italic",
+      "notes": ""
+    },
+    {
+      "id": "style.Heading2.color",
+      "aspect": "style:color",
+      "expected": "000000",
+      "actual": "000000",
+      "status": "pass",
+      "locator": "styles.xml:Heading2/color",
+      "notes": ""
+    },
+    {
+      "id": "style.Heading2.space_before",
+      "aspect": "style:space_before_pt",
+      "expected": 10.0,
+      "actual": 10.0,
+      "status": "pass",
+      "locator": "styles.xml:Heading2/space_before_pt",
+      "notes": ""
+    },
+    {
+      "id": "style.Heading2.space_after",
+      "aspect": "style:space_after_pt",
+      "expected": 0.0,
+      "actual": 0.0,
+      "status": "pass",
+      "locator": "styles.xml:Heading2/space_after_pt",
+      "notes": ""
+    },
+    {
+      "id": "style.Heading2.keep_with_next",
+      "aspect": "style:keep_with_next",
+      "expected": true,
+      "actual": true,
+      "status": "pass",
+      "locator": "styles.xml:Heading2/keep_with_next",
+      "notes": ""
+    },
+    {
+      "id": "style.Heading2.outline_level",
+      "aspect": "style:outline_level",
+      "expected": 2,
+      "actual": 2,
+      "status": "pass",
+      "locator": "styles.xml:Heading2/outline_level",
+      "notes": ""
+    },
+    {
+      "id": "heading.level2.style",
+      "aspect": "heading_mapping",
+      "expected": "Heading2",
+      "actual": {
+        "style": "Heading2",
+        "exists": true,
+        "used": 1
+      },
+      "status": "pass",
+      "locator": "styles.xml:Heading2",
+      "notes": ""
+    },
+    {
+      "id": "style.Heading3.font",
+      "aspect": "style:font_ascii",
+      "expected": "Times New Roman",
+      "actual": "Times New Roman",
+      "status": "pass",
+      "locator": "styles.xml:Heading3/font_ascii",
+      "notes": ""
+    },
+    {
+      "id": "style.Heading3.size",
+      "aspect": "style:size_pt",
+      "expected": 12.0,
+      "actual": 12.0,
+      "status": "pass",
+      "locator": "styles.xml:Heading3/size_pt",
+      "notes": ""
+    },
+    {
+      "id": "style.Heading3.bold",
+      "aspect": "style:bold",
+      "expected": true,
+      "actual": true,
+      "status": "pass",
+      "locator": "styles.xml:Heading3/bold",
+      "notes": ""
+    },
+    {
+      "id": "style.Heading3.color",
+      "aspect": "style:color",
+      "expected": "000000",
+      "actual": "000000",
+      "status": "pass",
+      "locator": "styles.xml:Heading3/color",
+      "notes": ""
+    },
+    {
+      "id": "style.Heading3.space_before",
+      "aspect": "style:space_before_pt",
+      "expected": 10.0,
+      "actual": 10.0,
+      "status": "pass",
+      "locator": "styles.xml:Heading3/space_before_pt",
+      "notes": ""
+    },
+    {
+      "id": "style.Heading3.space_after",
+      "aspect": "style:space_after_pt",
+      "expected": 0.0,
+      "actual": 0.0,
+      "status": "pass",
+      "locator": "styles.xml:Heading3/space_after_pt",
+      "notes": ""
+    },
+    {
+      "id": "style.Heading3.keep_with_next",
+      "aspect": "style:keep_with_next",
+      "expected": true,
+      "actual": true,
+      "status": "pass",
+      "locator": "styles.xml:Heading3/keep_with_next",
+      "notes": ""
+    },
+    {
+      "id": "style.Heading3.outline_level",
+      "aspect": "style:outline_level",
+      "expected": 3,
+      "actual": 3,
+      "status": "pass",
+      "locator": "styles.xml:Heading3/outline_level",
+      "notes": ""
+    },
+    {
+      "id": "heading.level3.style",
+      "aspect": "heading_mapping",
+      "expected": "Heading3",
+      "actual": {
+        "style": "Heading3",
+        "exists": true,
+        "used": 0
+      },
+      "status": "not_applicable",
+      "locator": "styles.xml:Heading3",
+      "notes": "style exists but the manuscript has no paragraph of this role"
+    },
+    {
+      "id": "style.Heading4.bold",
+      "aspect": "style:bold",
+      "expected": true,
+      "actual": true,
+      "status": "pass",
+      "locator": "styles.xml:Heading4/bold",
+      "notes": ""
+    },
+    {
+      "id": "style.Heading4.italic",
+      "aspect": "style:italic",
+      "expected": true,
+      "actual": true,
+      "status": "pass",
+      "locator": "styles.xml:Heading4/italic",
+      "notes": ""
+    },
+    {
+      "id": "style.Heading4.color",
+      "aspect": "style:color",
+      "expected": "4F81BD",
+      "actual": "4F81BD",
+      "status": "pass",
+      "locator": "styles.xml:Heading4/color",
+      "notes": ""
+    },
+    {
+      "id": "style.Heading4.space_before",
+      "aspect": "style:space_before_pt",
+      "expected": 10.0,
+      "actual": 10.0,
+      "status": "pass",
+      "locator": "styles.xml:Heading4/space_before_pt",
+      "notes": ""
+    },
+    {
+      "id": "style.Heading4.space_after",
+      "aspect": "style:space_after_pt",
+      "expected": 0.0,
+      "actual": 0.0,
+      "status": "pass",
+      "locator": "styles.xml:Heading4/space_after_pt",
+      "notes": ""
+    },
+    {
+      "id": "style.Heading4.keep_with_next",
+      "aspect": "style:keep_with_next",
+      "expected": true,
+      "actual": true,
+      "status": "pass",
+      "locator": "styles.xml:Heading4/keep_with_next",
+      "notes": ""
+    },
+    {
+      "id": "style.Heading4.outline_level",
+      "aspect": "style:outline_level",
+      "expected": 4,
+      "actual": 4,
+      "status": "pass",
+      "locator": "styles.xml:Heading4/outline_level",
+      "notes": ""
+    },
+    {
+      "id": "heading.level4.style",
+      "aspect": "heading_mapping",
+      "expected": "Heading4",
+      "actual": {
+        "style": "Heading4",
+        "exists": true,
+        "used": 0
+      },
+      "status": "not_applicable",
+      "locator": "styles.xml:Heading4",
+      "notes": "style exists but the manuscript has no paragraph of this role"
+    },
+    {
+      "id": "style.Title.font",
+      "aspect": "style:font_ascii",
+      "expected": "Times New Roman",
+      "actual": "Times New Roman",
+      "status": "pass",
+      "locator": "styles.xml:Title/font_ascii",
+      "notes": ""
+    },
+    {
+      "id": "style.Title.size",
+      "aspect": "style:size_pt",
+      "expected": 20.0,
+      "actual": 20.0,
+      "status": "pass",
+      "locator": "styles.xml:Title/size_pt",
+      "notes": ""
+    },
+    {
+      "id": "style.Title.bold",
+      "aspect": "style:bold",
+      "expected": true,
+      "actual": true,
+      "status": "pass",
+      "locator": "styles.xml:Title/bold",
+      "notes": ""
+    },
+    {
+      "id": "style.Title.alignment",
+      "aspect": "style:align",
+      "expected": "center",
+      "actual": "center",
+      "status": "pass",
+      "locator": "styles.xml:Title/align",
+      "notes": ""
+    },
+    {
+      "id": "style.Title.line_spacing",
+      "aspect": "style:line_spacing_multiple",
+      "expected": 1.0,
+      "actual": 1.0,
+      "status": "pass",
+      "locator": "styles.xml:Title/line_spacing_multiple",
+      "notes": ""
+    },
+    {
+      "id": "role.title.style",
+      "aspect": "role_mapping",
+      "expected": "Title",
+      "actual": {
+        "style": "Title",
+        "exists": true,
+        "used": 1
+      },
+      "status": "pass",
+      "locator": "styles.xml:Title",
+      "notes": ""
+    },
+    {
+      "id": "style.Subtitle.font",
+      "aspect": "style:font_ascii",
+      "expected": "Times New Roman",
+      "actual": "Times New Roman",
+      "status": "pass",
+      "locator": "styles.xml:Subtitle/font_ascii",
+      "notes": ""
+    },
+    {
+      "id": "style.Subtitle.size",
+      "aspect": "style:size_pt",
+      "expected": 12.0,
+      "actual": 12.0,
+      "status": "pass",
+      "locator": "styles.xml:Subtitle/size_pt",
+      "notes": ""
+    },
+    {
+      "id": "style.Subtitle.italic",
+      "aspect": "style:italic",
+      "expected": true,
+      "actual": true,
+      "status": "pass",
+      "locator": "styles.xml:Subtitle/italic",
+      "notes": ""
+    },
+    {
+      "id": "style.Subtitle.alignment",
+      "aspect": "style:align",
+      "expected": "center",
+      "actual": "center",
+      "status": "pass",
+      "locator": "styles.xml:Subtitle/align",
+      "notes": ""
+    },
+    {
+      "id": "role.subtitle.style",
+      "aspect": "role_mapping",
+      "expected": "Subtitle",
+      "actual": {
+        "style": "Subtitle",
+        "exists": true,
+        "used": 1
+      },
+      "status": "pass",
+      "locator": "styles.xml:Subtitle",
+      "notes": ""
+    },
+    {
+      "id": "style.Reference.font",
+      "aspect": "style:font_ascii",
+      "expected": "Times New Roman",
+      "actual": "Times New Roman",
+      "status": "pass",
+      "locator": "styles.xml:Reference/font_ascii",
+      "notes": ""
+    },
+    {
+      "id": "style.Reference.size",
+      "aspect": "style:size_pt",
+      "expected": 10.0,
+      "actual": 10.0,
+      "status": "pass",
+      "locator": "styles.xml:Reference/size_pt",
+      "notes": ""
+    },
+    {
+      "id": "style.Reference.line_spacing",
+      "aspect": "style:line_spacing_multiple",
+      "expected": 1.15,
+      "actual": 1.15,
+      "status": "pass",
+      "locator": "styles.xml:Reference/line_spacing_multiple",
+      "notes": ""
+    },
+    {
+      "id": "style.Reference.hanging_indent",
+      "aspect": "style:hanging_indent_cm",
+      "expected": 0.75,
+      "actual": 0.75,
+      "status": "pass",
+      "locator": "styles.xml:Reference/hanging_indent_cm",
+      "notes": ""
+    },
+    {
+      "id": "style.Reference.left_indent",
+      "aspect": "style:left_indent_cm",
+      "expected": 0.75,
+      "actual": 0.75,
+      "status": "pass",
+      "locator": "styles.xml:Reference/left_indent_cm",
+      "notes": ""
+    },
+    {
+      "id": "role.reference.style",
+      "aspect": "role_mapping",
+      "expected": "Reference",
+      "actual": {
+        "style": "Reference",
+        "exists": true,
+        "used": 2
+      },
+      "status": "pass",
+      "locator": "styles.xml:Reference",
+      "notes": ""
+    },
+    {
+      "id": "style.Caption.font",
+      "aspect": "style:font_ascii",
+      "expected": "Times New Roman",
+      "actual": "Times New Roman",
+      "status": "pass",
+      "locator": "styles.xml:Caption/font_ascii",
+      "notes": ""
+    },
+    {
+      "id": "style.Caption.size",
+      "aspect": "style:size_pt",
+      "expected": 9.0,
+      "actual": 9.0,
+      "status": "pass",
+      "locator": "styles.xml:Caption/size_pt",
+      "notes": ""
+    },
+    {
+      "id": "style.Caption.bold",
+      "aspect": "style:bold",
+      "expected": true,
+      "actual": true,
+      "status": "pass",
+      "locator": "styles.xml:Caption/bold",
+      "notes": ""
+    },
+    {
+      "id": "style.Caption.italic",
+      "aspect": "style:italic",
+      "expected": true,
+      "actual": true,
+      "status": "pass",
+      "locator": "styles.xml:Caption/italic",
+      "notes": ""
+    },
+    {
+      "id": "style.Caption.alignment",
+      "aspect": "style:align",
+      "expected": "center",
+      "actual": "center",
+      "status": "pass",
+      "locator": "styles.xml:Caption/align",
+      "notes": ""
+    },
+    {
+      "id": "style.Caption.line_spacing",
+      "aspect": "style:line_spacing_multiple",
+      "expected": 1.0,
+      "actual": 1.0,
+      "status": "pass",
+      "locator": "styles.xml:Caption/line_spacing_multiple",
+      "notes": ""
+    },
+    {
+      "id": "role.caption.style",
+      "aspect": "role_mapping",
+      "expected": "Caption",
+      "actual": {
+        "style": "Caption",
+        "exists": true,
+        "used": 2
+      },
+      "status": "pass",
+      "locator": "styles.xml:Caption",
+      "notes": ""
+    },
+    {
+      "id": "caption.table.position",
+      "aspect": "caption_position",
+      "expected": "above",
+      "actual": {
+        "expected": "above",
+        "targets": 1,
+        "with_caption": 1,
+        "positions": [
+          "above"
+        ]
+      },
+      "status": "pass",
+      "locator": "template sample paragraphs",
+      "notes": ""
+    },
+    {
+      "id": "caption.table.style",
+      "aspect": "caption_style",
+      "expected": "Caption",
+      "actual": {
+        "style": "Caption",
+        "captions": 1,
+        "matched": 1
+      },
+      "status": "pass",
+      "locator": "styles.xml:Caption",
+      "notes": ""
+    },
+    {
+      "id": "caption.figure.position",
+      "aspect": "caption_position",
+      "expected": "below",
+      "actual": {
+        "expected": "below",
+        "targets": 1,
+        "with_caption": 1,
+        "positions": [
+          "below"
+        ]
+      },
+      "status": "pass",
+      "locator": "template sample paragraphs",
+      "notes": ""
+    },
+    {
+      "id": "caption.figure.style",
+      "aspect": "caption_style",
+      "expected": "Caption",
+      "actual": {
+        "style": "Caption",
+        "captions": 1,
+        "matched": 1
+      },
+      "status": "pass",
+      "locator": "styles.xml:Caption",
+      "notes": ""
+    },
+    {
+      "id": "table.style",
+      "aspect": "table",
+      "expected": "TableGrid",
+      "actual": {
+        "style": "TableGrid",
+        "tables": 1,
+        "matched": 1
+      },
+      "status": "pass",
+      "locator": "tables in template",
+      "notes": ""
+    },
+    {
+      "id": "table.borders",
+      "aspect": "table",
+      "expected": {
+        "top": [
+          "single",
+          "12"
+        ],
+        "left": [
+          "nil",
+          null
+        ],
+        "bottom": [
+          "single",
+          "12"
+        ],
+        "right": [
+          "nil",
+          null
+        ],
+        "insideH": [
+          "nil",
+          null
+        ],
+        "insideV": [
+          "nil",
+          null
+        ]
+      },
+      "actual": {
+        "tables": 1,
+        "three_line_ok": 1,
+        "details": [
+          {
+            "id": "t01",
+            "top": "single",
+            "bottom": "single",
+            "insideV": "nil"
+          }
+        ]
+      },
+      "status": "pass",
+      "locator": "tblPr/tblBorders",
+      "notes": ""
+    },
+    {
+      "id": "header.text",
+      "aspect": "header",
+      "expected": "Journal of Synthetic Studies",
+      "actual": "Journal of Synthetic Studies",
+      "status": "pass",
+      "locator": "header*.xml",
+      "notes": ""
+    },
+    {
+      "id": "footer.text",
+      "aspect": "footer",
+      "expected": "1",
+      "actual": "1",
+      "status": "pass",
+      "locator": "footer*.xml",
+      "notes": ""
+    },
+    {
+      "id": "footer.page_field",
+      "aspect": "footer",
+      "expected": true,
+      "actual": true,
+      "status": "pass",
+      "locator": "footer*.xml",
+      "notes": ""
+    },
+    {
+      "id": "toc.field",
+      "aspect": "toc",
+      "expected": true,
+      "actual": {
+        "toc_field": true,
+        "update_fields": true
+      },
+      "status": "pass",
+      "locator": "template TOC field",
+      "notes": ""
+    },
+    {
+      "id": "direct_typography",
+      "aspect": "direct formatting",
+      "expected": {
+        "paragraphs_with_direct_typography": 0
+      },
+      "actual": {
+        "paragraphs_with_direct_typography": 0,
+        "examples": []
+      },
+      "status": "pass",
+      "locator": "run rPr in document.xml",
+      "notes": "fonts/sizes/colors must come from template styles, not direct run formatting"
+    },
+    {
+      "id": "update_fields",
+      "aspect": "toc",
+      "expected": {
+        "update_fields": true
+      },
+      "actual": true,
+      "status": "pass",
+      "locator": "settings.xml/updateFields",
+      "notes": "Word must refresh the TOC on open"
+    }
+  ],
+  "counts": {
+    "pass": 80,
+    "not_applicable": 2
+  },
+  "environment": [
+    {
+      "font": "Courier",
+      "available": true
+    },
+    {
+      "font": "Times New Roman",
+      "available": true
+    }
+  ],
+  "warnings": [],
+  "route": "docx"
+}

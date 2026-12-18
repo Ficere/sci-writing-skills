@@ -1,0 +1,84 @@
+{
+  "schema": "render-record/v1",
+  "manuscript": "manuscript_formatted.docx",
+  "manuscript_sha256": "14f4165788ff6c3c535d81afd072852401b032b4d24fd5113b7428c9c914640c",
+  "template": {
+    "file": "template.docx",
+    "sha256": "8e8c652f6e2f4c43",
+    "route": "docx",
+    "page": {
+      "size_cm": {
+        "width": 21.001,
+        "height": 29.7
+      },
+      "margins_cm": {
+        "top": 2.499,
+        "bottom": 2.499,
+        "left": 3.0,
+        "right": 2.499
+      },
+      "columns": 1,
+      "column_space_cm": 1.27,
+      "orientation": "portrait",
+      "different_first_page": false
+    },
+    "role_styles": {
+      "normal": "Normal",
+      "title": "Title",
+      "subtitle": "Subtitle",
+      "heading1": "Heading1",
+      "heading2": "Heading2",
+      "heading3": "Heading3",
+      "heading4": "Heading4",
+      "caption": "Caption",
+      "reference": "Reference",
+      "toc": "TOCHeading",
+      "table_caption": "Caption",
+      "figure_caption": "Caption"
+    }
+  },
+  "render": {
+    "route": "pillow-page-preview",
+    "ok": true,
+    "pdf": null,
+    "html": "preview/preview.html",
+    "images": [
+      {
+        "page": 1,
+        "file": "preview/page-01.png"
+      },
+      {
+        "page": 2,
+        "file": "preview/page-02.png"
+      }
+    ],
+    "page_count": 2,
+    "errors": [],
+    "warnings": [],
+    "note": "LibreOffice not available: previews are laid out from the template's page size/margins and output styles with Pillow. Approximate; inspect the DOCX in Word for exact line breaks."
+  },
+  "version": {
+    "skill": {
+      "name": "academic-manuscript-template-formatting",
+      "version": "1.0.0"
+    },
+    "applied_at": null,
+    "route": "manuscript-base-template-styles",
+    "update_fields": true,
+    "styles_imported": 165,
+    "python": "3.12.14",
+    "python_docx": "1.2.0"
+  },
+  "conformance": {
+    "ok": true,
+    "counts": {
+      "pass": 80,
+      "not_applicable": 2
+    }
+  },
+  "fidelity": {
+    "ok": true,
+    "failures": []
+  },
+  "generated_at": "2026-12-18T21:12:51Z"
+}

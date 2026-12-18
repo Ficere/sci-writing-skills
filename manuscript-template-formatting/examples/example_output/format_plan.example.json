@@ -1,0 +1,41 @@
+{
+  "case_id": "SYNTH-FMT-01",
+  "output_name": "manuscript_formatted.docx",
+  "role_overrides": {
+    "p0002": "subtitle"
+  },
+  "caption_positions": {
+    "table": "above",
+    "figure": "below"
+  },
+  "table_style": "Table Grid",
+  "three_line_table": true,
+  "allowed_edits": [
+    {
+      "paragraph_match": "Running title",
+      "from": "Running title: Fed-batch CFPS",
+      "to": "Running title: Fed-batch CFPS at bench scale",
+      "reason": "template requires the running title to match the full title"
+    }
+  ],
+  "change_log": [
+    {
+      "action": "Mapped manuscript Heading 1/2 to the template's Heading 1/2 styles",
+      "reason": "style-bound hierarchy"
+    },
+    {
+      "action": "Moved Table 1 caption above the table and Figure 1 caption below the figure",
+      "reason": "template caption positions"
+    },
+    {
+      "action": "Set the author line to the Subtitle style",
+      "reason": "template title block"
+    }
+  ],
+  "limitations": [
+    "Synthetic selfcheck data; template has a single section so no cover page."
+  ],
+  "uncertainties": [
+    "None for the synthetic case."
+  ]
+}

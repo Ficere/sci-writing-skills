@@ -1,0 +1,119 @@
+{
+  "ok": true,
+  "original": "/tmp/fmt-selfcheck/case/manuscript.docx",
+  "output": "/tmp/fmt-selfcheck/work/formatted.docx",
+  "checks": [
+    {
+      "check": "paragraph_texts_missing",
+      "ok": true,
+      "detail": "0 original paragraph(s) missing; first: []"
+    },
+    {
+      "check": "paragraph_texts_extra",
+      "ok": true,
+      "detail": "0 unexpected paragraph(s) in output; first: []"
+    },
+    {
+      "check": "table_count",
+      "ok": true,
+      "detail": "original=1 output=1"
+    },
+    {
+      "check": "table_shape",
+      "ok": true,
+      "detail": "rows/cols original=[(3, 3)] output=[(3, 3)]"
+    },
+    {
+      "check": "table_cells",
+      "ok": true,
+      "detail": "missing=0 extra=0; first_missing=[]"
+    },
+    {
+      "check": "in_body_images",
+      "ok": true,
+      "detail": "original=1 output=1"
+    },
+    {
+      "check": "equations",
+      "ok": true,
+      "detail": "original=1 output=1"
+    },
+    {
+      "check": "footnote_refs",
+      "ok": true,
+      "detail": "original=0 output=0"
+    },
+    {
+      "check": "endnote_refs",
+      "ok": true,
+      "detail": "original=0 output=0"
+    },
+    {
+      "check": "comment_refs",
+      "ok": true,
+      "detail": "original=0 output=0"
+    },
+    {
+      "check": "bookmarks",
+      "ok": true,
+      "detail": "original=0 output=0"
+    },
+    {
+      "check": "hyperlinks",
+      "ok": true,
+      "detail": "original=0 output=0"
+    },
+    {
+      "check": "field_paragraphs",
+      "ok": true,
+      "detail": "original=0 output=0"
+    },
+    {
+      "check": "section_count",
+      "ok": true,
+      "detail": "original=1 output=1"
+    },
+    {
+      "check": "footnotes_part",
+      "ok": true,
+      "detail": "original=0 output=0"
+    },
+    {
+      "check": "endnotes_part",
+      "ok": true,
+      "detail": "original=0 output=0"
+    },
+    {
+      "check": "comments_part",
+      "ok": true,
+      "detail": "original=0 output=0"
+    },
+    {
+      "check": "media_files",
+      "ok": true,
+      "detail": "original=1 output=1 (output may add template header media)"
+    },
+    {
+      "check": "total_text_chars",
+      "ok": true,
+      "detail": "original=1205 output=1205 (after allowed edits)"
+    }
+  ],
+  "failures": [],
+  "paragraphs": {
+    "original": 20,
+    "output": 20,
+    "missing": 0,
+    "extra": 0
+  },
+  "missing_samples": [],
+  "extra_samples": [],
+  "allowed_edits": [
+    {
+      "paragraph_match": "Running title",
+      "from": "Running title: Fed-batch CFPS",
+      "to": "Running title: Fed-batch CFPS at bench scale",
+      "reason": "template requires the running title to match the full title"
+    }
+  ]
+}

@@ -1,0 +1,476 @@
+{
+  "schema": "fact-source-map/v1",
+  "manuscript": {
+    "file": "manuscript.docx",
+    "sha256": ""
+  },
+  "template": {
+    "file": "template.docx",
+    "sha256": "8e8c652f6e2f4c43"
+  },
+  "policy": "no new facts/numbers/terms/citations added; content units are copied verbatim and only styles/formatting change; declared allowed_edits are listed below",
+  "allowed_edits": [
+    {
+      "paragraph_match": "Running title",
+      "from": "Running title: Fed-batch CFPS",
+      "to": "Running title: Fed-batch CFPS at bench scale",
+      "reason": "template requires the running title to match the full title"
+    }
+  ],
+  "units_total": 29,
+  "units_unchanged": 28,
+  "units_edited": 1,
+  "units_missing_in_output": 0,
+  "units": [
+    {
+      "unit_id": "p0001",
+      "kind": "p",
+      "role": "title",
+      "text": "Fed-batch cell-free protein synthesis at bench scale",
+      "numbers": [],
+      "status": "unchanged",
+      "present_in_output": true,
+      "source": {
+        "file": "manuscript.docx",
+        "sha256": "",
+        "locator": "p0001"
+      }
+    },
+    {
+      "unit_id": "p0002",
+      "kind": "p",
+      "role": "body",
+      "text": "A. Researcher, B. Collaborator — Synthetic Institute",
+      "numbers": [],
+      "status": "unchanged",
+      "present_in_output": true,
+      "source": {
+        "file": "manuscript.docx",
+        "sha256": "",
+        "locator": "p0002"
+      }
+    },
+    {
+      "unit_id": "p0003",
+      "kind": "p",
+      "role": "body",
+      "text": "Running title: Fed-batch CFPS",
+      "numbers": [],
+      "status": "edited_by_allowed_edit",
+      "present_in_output": true,
+      "source": {
+        "file": "manuscript.docx",
+        "sha256": "",
+        "locator": "p0003"
+      }
+    },
+    {
+      "unit_id": "p0004",
+      "kind": "p",
+      "role": "body",
+      "text": "Keywords: cell-free synthesis, fed-batch, GFP",
+      "numbers": [],
+      "status": "unchanged",
+      "present_in_output": true,
+      "source": {
+        "file": "manuscript.docx",
+        "sha256": "",
+        "locator": "p0004"
+      }
+    },
+    {
+      "unit_id": "p0005",
+      "kind": "p",
+      "role": "heading:1",
+      "text": "1 Introduction",
+      "numbers": [
+        "1"
+      ],
+      "status": "unchanged",
+      "present_in_output": true,
+      "source": {
+        "file": "manuscript.docx",
+        "sha256": "",
+        "locator": "p0005"
+      }
+    },
+    {
+      "unit_id": "p0006",
+      "kind": "p",
+      "role": "body",
+      "text": "Cell-free protein synthesis enables rapid prototyping of protein constructs. In this study we tested a fed-batch glucose strategy in a bench-scale reactor.",
+      "numbers": [],
+      "status": "unchanged",
+      "present_in_output": true,
+      "source": {
+        "file": "manuscript.docx",
+        "sha256": "",
+        "locator": "p0006"
+      }
+    },
+    {
+      "unit_id": "p0007",
+      "kind": "p",
+      "role": "heading:2",
+      "text": "1.1 Background",
+      "numbers": [
+        "1.1"
+      ],
+      "status": "unchanged",
+      "present_in_output": true,
+      "source": {
+        "file": "manuscript.docx",
+        "sha256": "",
+        "locator": "p0007"
+      }
+    },
+    {
+      "unit_id": "p0008",
+      "kind": "p",
+      "role": "body",
+      "text": "Fed-batch operation may extend the reaction window, but reports in small-scale formats are sparse.",
+      "numbers": [],
+      "status": "unchanged",
+      "present_in_output": true,
+      "source": {
+        "file": "manuscript.docx",
+        "sha256": "",
+        "locator": "p0008"
+      }
+    },
+    {
+      "unit_id": "p0009",
+      "kind": "p",
+      "role": "heading:1",
+      "text": "2 Methods",
+      "numbers": [
+        "2"
+      ],
+      "status": "unchanged",
+      "present_in_output": true,
+      "source": {
+        "file": "manuscript.docx",
+        "sha256": "",
+        "locator": "p0009"
+      }
+    },
+    {
+      "unit_id": "p0010",
+      "kind": "p",
+      "role": "body",
+      "text": "Reactions were performed in 10 mL stirred reactors at 30 °C. Fed-batch glucose was added at 2 g/L every 30 min for 4 h.",
+      "numbers": [
+        "10",
+        "30",
+        "2",
+        "30",
+        "4"
+      ],
+      "status": "unchanged",
+      "present_in_output": true,
+      "source": {
+        "file": "manuscript.docx",
+        "sha256": "",
+        "locator": "p0010"
+      }
+    },
+    {
+      "unit_id": "p0011",
+      "kind": "p",
+      "role": "caption",
+      "text": "Table 1. GFP yield in batch and fed-batch runs.",
+      "numbers": [
+        "1"
+      ],
+      "status": "unchanged",
+      "present_in_output": true,
+      "source": {
+        "file": "manuscript.docx",
+        "sha256": "",
+        "locator": "p0011"
+      }
+    },
+    {
+      "unit_id": "p0012",
+      "kind": "p",
+      "role": "caption",
+      "text": "Figure 1. Volumetric productivity under fed-batch operation.",
+      "numbers": [
+        "1"
+      ],
+      "status": "unchanged",
+      "present_in_output": true,
+      "source": {
+        "file": "manuscript.docx",
+        "sha256": "",
+        "locator": "p0012"
+      }
+    },
+    {
+      "unit_id": "p0014",
+      "kind": "p",
+      "role": "heading:1",
+      "text": "3 Results",
+      "numbers": [
+        "3"
+      ],
+      "status": "unchanged",
+      "present_in_output": true,
+      "source": {
+        "file": "manuscript.docx",
+        "sha256": "",
+        "locator": "p0014"
+      }
+    },
+    {
+      "unit_id": "p0015",
+      "kind": "p",
+      "role": "body",
+      "text": "Fed-batch CFPS increased final GFP yield by 42% compared with the batch control across three independent runs.",
+      "numbers": [
+        "42%"
+      ],
+      "status": "unchanged",
+      "present_in_output": true,
+      "source": {
+        "file": "manuscript.docx",
+        "sha256": "",
+        "locator": "p0015"
+      }
+    },
+    {
+      "unit_id": "p0016",
+      "kind": "p",
+      "role": "body",
+      "text": "Yield gain is computed as Y = Y_fed / Y_batch - 1",
+      "numbers": [
+        "1"
+      ],
+      "status": "unchanged",
+      "present_in_output": true,
+      "source": {
+        "file": "manuscript.docx",
+        "sha256": "",
+        "locator": "p0016"
+      }
+    },
+    {
+      "unit_id": "p0017",
+      "kind": "p",
+      "role": "heading:1",
+      "text": "4 Discussion",
+      "numbers": [
+        "4"
+      ],
+      "status": "unchanged",
+      "present_in_output": true,
+      "source": {
+        "file": "manuscript.docx",
+        "sha256": "",
+        "locator": "p0017"
+      }
+    },
+    {
+      "unit_id": "p0018",
+      "kind": "p",
+      "role": "body",
+      "text": "Our data support a productivity benefit at bench scale but do not establish a mechanism.",
+      "numbers": [],
+      "status": "unchanged",
+      "present_in_output": true,
+      "source": {
+        "file": "manuscript.docx",
+        "sha256": "",
+        "locator": "p0018"
+      }
+    },
+    {
+      "unit_id": "p0019",
+      "kind": "p",
+      "role": "heading:1",
+      "text": "References",
+      "numbers": [],
+      "status": "unchanged",
+      "present_in_output": true,
+      "source": {
+        "file": "manuscript.docx",
+        "sha256": "",
+        "locator": "p0019"
+      }
+    },
+    {
+      "unit_id": "p0020",
+      "kind": "p",
+      "role": "reference",
+      "text": "1. Smith J. et al. (2023) Cell-free synthesis at bench scale. J Synth Methods 12: 34-45.",
+      "numbers": [
+        "1",
+        "2023",
+        "12",
+        "34",
+        "45"
+      ],
+      "status": "unchanged",
+      "present_in_output": true,
+      "source": {
+        "file": "manuscript.docx",
+        "sha256": "",
+        "locator": "p0020"
+      }
+    },
+    {
+      "unit_id": "p0021",
+      "kind": "p",
+      "role": "reference",
+      "text": "2. Doe A. (2022) Fed-batch operation for cell-free systems. Bioprocess Notes 8: 1-9.",
+      "numbers": [
+        "2",
+        "2022",
+        "8",
+        "1",
+        "9"
+      ],
+      "status": "unchanged",
+      "present_in_output": true,
+      "source": {
+        "file": "manuscript.docx",
+        "sha256": "",
+        "locator": "p0021"
+      }
+    },
+    {
+      "unit_id": "t01:r0c0",
+      "kind": "cell",
+      "role": "",
+      "text": "Condition",
+      "numbers": [],
+      "status": "unchanged",
+      "present_in_output": true,
+      "source": {
+        "file": "manuscript.docx",
+        "sha256": "",
+        "locator": "t01:r0c0"
+      }
+    },
+    {
+      "unit_id": "t01:r0c1",
+      "kind": "cell",
+      "role": "",
+      "text": "Yield (mg/L)",
+      "numbers": [],
+      "status": "unchanged",
+      "present_in_output": true,
+      "source": {
+        "file": "manuscript.docx",
+        "sha256": "",
+        "locator": "t01:r0c1"
+      }
+    },
+    {
+      "unit_id": "t01:r0c2",
+      "kind": "cell",
+      "role": "",
+      "text": "Runs",
+      "numbers": [],
+      "status": "unchanged",
+      "present_in_output": true,
+      "source": {
+        "file": "manuscript.docx",
+        "sha256": "",
+        "locator": "t01:r0c2"
+      }
+    },
+    {
+      "unit_id": "t01:r1c0",
+      "kind": "cell",
+      "role": "",
+      "text": "Batch",
+      "numbers": [],
+      "status": "unchanged",
+      "present_in_output": true,
+      "source": {
+        "file": "manuscript.docx",
+        "sha256": "",
+        "locator": "t01:r1c0"
+      }
+    },
+    {
+      "unit_id": "t01:r1c1",
+      "kind": "cell",
+      "role": "",
+      "text": "120",
+      "numbers": [
+        "120"
+      ],
+      "status": "unchanged",
+      "present_in_output": true,
+      "source": {
+        "file": "manuscript.docx",
+        "sha256": "",
+        "locator": "t01:r1c1"
+      }
+    },
+    {
+      "unit_id": "t01:r1c2",
+      "kind": "cell",
+      "role": "",
+      "text": "3",
+      "numbers": [
+        "3"
+      ],
+      "status": "unchanged",
+      "present_in_output": true,
+      "source": {
+        "file": "manuscript.docx",
+        "sha256": "",
+        "locator": "t01:r1c2"
+      }
+    },
+    {
+      "unit_id": "t01:r2c0",
+      "kind": "cell",
+      "role": "",
+      "text": "Fed-batch",
+      "numbers": [],
+      "status": "unchanged",
+      "present_in_output": true,
+      "source": {
+        "file": "manuscript.docx",
+        "sha256": "",
+        "locator": "t01:r2c0"
+      }
+    },
+    {
+      "unit_id": "t01:r2c1",
+      "kind": "cell",
+      "role": "",
+      "text": "170",
+      "numbers": [
+        "170"
+      ],
+      "status": "unchanged",
+      "present_in_output": true,
+      "source": {
+        "file": "manuscript.docx",
+        "sha256": "",
+        "locator": "t01:r2c1"
+      }
+    },
+    {
+      "unit_id": "t01:r2c2",
+      "kind": "cell",
+      "role": "",
+      "text": "3",
+      "numbers": [
+        "3"
+      ],
+      "status": "unchanged",
+      "present_in_output": true,
+      "source": {
+        "file": "manuscript.docx",
+        "sha256": "",
+        "locator": "t01:r2c2"
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "case_id": "SYNTH-FMT-01",
+  "task_instruction": "Synthetic selfcheck case (NOT a formal case). Format manuscript.docx to match template.docx: page setup, styles (Times New Roman 11pt Normal, Heading 1-3, Title, Caption, Reference), table three-line borders with caption above, figure caption below, header/footer, TOC; keep all content.",
+  "output_contract": {
+    "case_id": "原样保留",
+    "deliverable": "可编辑的目标文稿",
+    "preserved_facts": "数字、条件、术语和来源",
+    "evidence_map": "关键论断到来源定位的映射",
+    "change_log": "修改动作、原因、人工确认项",
+    "format_spec": "格式规格核对清单",
+    "render": "渲染与版本记录"
+  },
+  "source": {
+    "title": "Fed-batch cell-free protein synthesis at bench scale",
+    "doi": null
+  }
+}

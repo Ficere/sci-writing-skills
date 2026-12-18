@@ -1,0 +1,1310 @@
+{
+  "file": "/tmp/fmt-selfcheck/case/template.docx",
+  "name": "template.docx",
+  "sha256": "8e8c652f6e2f4c43",
+  "route": "docx",
+  "sections": [
+    {
+      "page_width_cm": 21.001,
+      "page_height_cm": 29.7,
+      "orientation": "portrait",
+      "margin_top_cm": 2.499,
+      "margin_bottom_cm": 2.499,
+      "margin_left_cm": 3.0,
+      "margin_right_cm": 2.499,
+      "header_distance_cm": 1.27,
+      "footer_distance_cm": 1.27,
+      "gutter_cm": 0.0,
+      "columns": 1,
+      "column_space_cm": 1.27,
+      "index": 0,
+      "start_type": "NEW_PAGE (2)",
+      "header_text": "Journal of Synthetic Studies",
+      "header_linked": false,
+      "footer_text": "1",
+      "footer_linked": false,
+      "header_xml_has_page_field": false,
+      "footer_xml_has_page_field": true
+    }
+  ],
+  "page": {
+    "size_cm": {
+      "width": 21.001,
+      "height": 29.7
+    },
+    "margins_cm": {
+      "top": 2.499,
+      "bottom": 2.499,
+      "left": 3.0,
+      "right": 2.499
+    },
+    "columns": 1,
+    "column_space_cm": 1.27,
+    "orientation": "portrait",
+    "different_first_page": false
+  },
+  "styles": {
+    "Normal": {
+      "id": "Normal",
+      "name": "Normal",
+      "type": "PARAGRAPH",
+      "builtin": true,
+      "hidden": false,
+      "next": "Normal",
+      "font_ascii": "Times New Roman",
+      "font_eastasia": "Times New Roman",
+      "size_pt": 11.0,
+      "direct_keys": [
+        "font_ascii",
+        "font_eastasia",
+        "size_pt"
+      ],
+      "space_after_pt": 6.0,
+      "line_spacing_multiple": 1.5,
+      "first_line_indent_cm": 0.741
+    },
+    "Title": {
+      "id": "Title",
+      "name": "Title",
+      "type": "PARAGRAPH",
+      "builtin": true,
+      "hidden": false,
+      "based_on": "Normal",
+      "next": "Normal",
+      "font_ascii": "Times New Roman",
+      "font_eastasia": null,
+      "size_pt": 20.0,
+      "bold": true,
+      "color": "17365D",
+      "direct_keys": [
+        "font_ascii",
+        "font_eastasia",
+        "size_pt",
+        "bold",
+        "color"
+      ],
+      "align": "center",
+      "space_after_pt": 15.0,
+      "line_spacing_multiple": 1.0
+    },
+    "Subtitle": {
+      "id": "Subtitle",
+      "name": "Subtitle",
+      "type": "PARAGRAPH",
+      "builtin": true,
+      "hidden": false,
+      "based_on": "Normal",
+      "next": "Normal",
+      "font_ascii": "Times New Roman",
+      "font_eastasia": null,
+      "size_pt": 12.0,
+      "italic": true,
+      "color": "4F81BD",
+      "direct_keys": [
+        "font_ascii",
+        "font_eastasia",
+        "size_pt",
+        "italic",
+        "color"
+      ],
+      "align": "center",
+      "ilvl": "1"
+    },
+    "Heading1": {
+      "id": "Heading1",
+      "name": "Heading 1",
+      "type": "PARAGRAPH",
+      "builtin": true,
+      "hidden": false,
+      "based_on": "Normal",
+      "next": "Normal",
+      "font_ascii": "Times New Roman",
+      "font_eastasia": null,
+      "size_pt": 16.0,
+      "bold": true,
+      "italic": false,
+      "color": "000000",
+      "direct_keys": [
+        "font_ascii",
+        "font_eastasia",
+        "size_pt",
+        "bold",
+        "italic",
+        "color"
+      ],
+      "space_before_pt": 12.0,
+      "space_after_pt": 6.0,
+      "keep_with_next": true,
+      "outline_level": 1
+    },
+    "Heading2": {
+      "id": "Heading2",
+      "name": "Heading 2",
+      "type": "PARAGRAPH",
+      "builtin": true,
+      "hidden": false,
+      "based_on": "Normal",
+      "next": "Normal",
+      "font_ascii": "Times New Roman",
+      "font_eastasia": null,
+      "size_pt": 14.0,
+      "bold": true,
+      "italic": false,
+      "color": "000000",
+      "direct_keys": [
+        "font_ascii",
+        "font_eastasia",
+        "size_pt",
+        "bold",
+        "italic",
+        "color"
+      ],
+      "space_before_pt": 10.0,
+      "space_after_pt": 0.0,
+      "keep_with_next": true,
+      "outline_level": 2
+    },
+    "Heading3": {
+      "id": "Heading3",
+      "name": "Heading 3",
+      "type": "PARAGRAPH",
+      "builtin": true,
+      "hidden": false,
+      "based_on": "Normal",
+      "next": "Normal",
+      "font_ascii": "Times New Roman",
+      "font_eastasia": null,
+      "size_pt": 12.0,
+      "bold": true,
+      "color": "000000",
+      "direct_keys": [
+        "font_ascii",
+        "font_eastasia",
+        "size_pt",
+        "bold",
+        "color"
+      ],
+      "space_before_pt": 10.0,
+      "space_after_pt": 0.0,
+      "keep_with_next": true,
+      "outline_level": 3
+    },
+    "Heading4": {
+      "id": "Heading4",
+      "name": "Heading 4",
+      "type": "PARAGRAPH",
+      "builtin": true,
+      "hidden": true,
+      "based_on": "Normal",
+      "next": "Normal",
+      "font_ascii": null,
+      "font_eastasia": null,
+      "bold": true,
+      "italic": true,
+      "color": "4F81BD",
+      "direct_keys": [
+        "font_ascii",
+        "font_eastasia",
+        "bold",
+        "italic",
+        "color"
+      ],
+      "space_before_pt": 10.0,
+      "space_after_pt": 0.0,
+      "keep_with_next": true,
+      "outline_level": 4
+    },
+    "Caption": {
+      "id": "Caption",
+      "name": "Caption",
+      "type": "PARAGRAPH",
+      "builtin": true,
+      "hidden": true,
+      "based_on": "Normal",
+      "next": "Normal",
+      "font_ascii": "Times New Roman",
+      "font_eastasia": null,
+      "size_pt": 9.0,
+      "bold": true,
+      "italic": true,
+      "color": "000000",
+      "direct_keys": [
+        "font_ascii",
+        "font_eastasia",
+        "size_pt",
+        "bold",
+        "italic",
+        "color"
+      ],
+      "align": "center",
+      "line_spacing_multiple": 1.0
+    },
+    "Reference": {
+      "id": "Reference",
+      "name": "Reference",
+      "type": "PARAGRAPH",
+      "builtin": false,
+      "hidden": false,
+      "based_on": "Normal",
+      "next": "Reference",
+      "font_ascii": "Times New Roman",
+      "font_eastasia": null,
+      "size_pt": 10.0,
+      "direct_keys": [
+        "font_ascii",
+        "font_eastasia",
+        "size_pt"
+      ],
+      "line_spacing_multiple": 1.15,
+      "hanging_indent_cm": 0.75,
+      "left_indent_cm": 0.75
+    },
+    "TOCHeading": {
+      "id": "TOCHeading",
+      "name": "TOC Heading",
+      "type": "PARAGRAPH",
+      "builtin": true,
+      "hidden": true,
+      "based_on": "Heading1",
+      "next": "Normal",
+      "outline_level": 10
+    },
+    "Heading5": {
+      "id": "Heading5",
+      "name": "Heading 5",
+      "type": "PARAGRAPH",
+      "builtin": true,
+      "hidden": true,
+      "based_on": "Normal",
+      "next": "Normal",
+      "font_ascii": null,
+      "font_eastasia": null,
+      "color": "243F60",
+      "direct_keys": [
+        "font_ascii",
+        "font_eastasia",
+        "color"
+      ],
+      "space_before_pt": 10.0,
+      "space_after_pt": 0.0,
+      "keep_with_next": true,
+      "outline_level": 5
+    },
+    "Heading6": {
+      "id": "Heading6",
+      "name": "Heading 6",
+      "type": "PARAGRAPH",
+      "builtin": true,
+      "hidden": true,
+      "based_on": "Normal",
+      "next": "Normal",
+      "font_ascii": null,
+      "font_eastasia": null,
+      "italic": true,
+      "color": "243F60",
+      "direct_keys": [
+        "font_ascii",
+        "font_eastasia",
+        "italic",
+        "color"
+      ],
+      "space_before_pt": 10.0,
+      "space_after_pt": 0.0,
+      "keep_with_next": true,
+      "outline_level": 6
+    },
+    "Heading7": {
+      "id": "Heading7",
+      "name": "Heading 7",
+      "type": "PARAGRAPH",
+      "builtin": true,
+      "hidden": true,
+      "based_on": "Normal",
+      "next": "Normal",
+      "font_ascii": null,
+      "font_eastasia": null,
+      "italic": true,
+      "color": "404040",
+      "direct_keys": [
+        "font_ascii",
+        "font_eastasia",
+        "italic",
+        "color"
+      ],
+      "space_before_pt": 10.0,
+      "space_after_pt": 0.0,
+      "keep_with_next": true,
+      "outline_level": 7
+    },
+    "Heading8": {
+      "id": "Heading8",
+      "name": "Heading 8",
+      "type": "PARAGRAPH",
+      "builtin": true,
+      "hidden": true,
+      "based_on": "Normal",
+      "next": "Normal",
+      "font_ascii": null,
+      "font_eastasia": null,
+      "size_pt": 10.0,
+      "color": "4F81BD",
+      "direct_keys": [
+        "font_ascii",
+        "font_eastasia",
+        "size_pt",
+        "color"
+      ],
+      "space_before_pt": 10.0,
+      "space_after_pt": 0.0,
+      "keep_with_next": true,
+      "outline_level": 8
+    },
+    "Heading9": {
+      "id": "Heading9",
+      "name": "Heading 9",
+      "type": "PARAGRAPH",
+      "builtin": true,
+      "hidden": true,
+      "based_on": "Normal",
+      "next": "Normal",
+      "font_ascii": null,
+      "font_eastasia": null,
+      "size_pt": 10.0,
+      "italic": true,
+      "color": "404040",
+      "direct_keys": [
+        "font_ascii",
+        "font_eastasia",
+        "size_pt",
+        "italic",
+        "color"
+      ],
+      "space_before_pt": 10.0,
+      "space_after_pt": 0.0,
+      "keep_with_next": true,
+      "outline_level": 9
+    },
+    "BodyText": {
+      "id": "BodyText",
+      "name": "Body Text",
+      "type": "PARAGRAPH",
+      "builtin": true,
+      "hidden": false,
+      "based_on": "Normal",
+      "next": "BodyText",
+      "space_after_pt": 6.0
+    },
+    "BodyText2": {
+      "id": "BodyText2",
+      "name": "Body Text 2",
+      "type": "PARAGRAPH",
+      "builtin": true,
+      "hidden": false,
+      "based_on": "Normal",
+      "next": "BodyText2",
+      "space_after_pt": 6.0,
+      "line_spacing_multiple": 2.0
+    },
+    "BodyText3": {
+      "id": "BodyText3",
+      "name": "Body Text 3",
+      "type": "PARAGRAPH",
+      "builtin": true,
+      "hidden": false,
+      "based_on": "Normal",
+      "next": "BodyText3",
+      "size_pt": 8.0,
+      "direct_keys": [
+        "size_pt"
+      ],
+      "space_after_pt": 6.0
+    }
+  },
+  "role_styles": {
+    "normal": "Normal",
+    "title": "Title",
+    "subtitle": "Subtitle",
+    "heading1": "Heading1",
+    "heading2": "Heading2",
+    "heading3": "Heading3",
+    "heading4": "Heading4",
+    "caption": "Caption",
+    "reference": "Reference",
+    "toc": "TOCHeading",
+    "table_caption": "Caption",
+    "figure_caption": "Caption"
+  },
+  "doc_defaults": {
+    "rPr": {
+      "font_ascii": null,
+      "font_eastasia": null,
+      "size_pt": 11.0,
+      "direct_keys": [
+        "font_ascii",
+        "font_eastasia",
+        "size_pt"
+      ]
+    },
+    "pPr": {
+      "space_after_pt": 10.0,
+      "line_spacing_multiple": 1.15
+    }
+  },
+  "sample_paragraphs": [
+    {
+      "id": "p0001",
+      "role": "title",
+      "style_name": "Title",
+      "style_id": "Title",
+      "text": "Template title placeholder"
+    },
+    {
+      "id": "p0002",
+      "role": "subtitle",
+      "style_name": "Subtitle",
+      "style_id": "Subtitle",
+      "text": "Author One, Institution; Author Two, Institution"
+    },
+    {
+      "id": "p0003",
+      "role": "body",
+      "style_name": "",
+      "style_id": "",
+      "text": "Table of Contents"
+    },
+    {
+      "id": "p0004",
+      "role": "heading:1",
+      "style_name": "Heading 1",
+      "style_id": "Heading1",
+      "text": "1 Introduction"
+    },
+    {
+      "id": "p0005",
+      "role": "body",
+      "style_name": "",
+      "style_id": "",
+      "text": "This is template sample body text that must not appear in the formatted manuscript."
+    },
+    {
+      "id": "p0006",
+      "role": "caption",
+      "style_name": "Caption",
+      "style_id": "Caption",
+      "text": "Table 1. Template sample table caption"
+    },
+    {
+      "id": "p0008",
+      "role": "caption",
+      "style_name": "Caption",
+      "style_id": "Caption",
+      "text": "Figure 1. Template sample figure caption"
+    },
+    {
+      "id": "p0009",
+      "role": "heading:1",
+      "style_name": "Heading 1",
+      "style_id": "Heading1",
+      "text": "References"
+    },
+    {
+      "id": "p0010",
+      "role": "reference",
+      "style_name": "Reference",
+      "style_id": "Reference",
+      "text": "1. Example J. (2024) Template sample reference. J Test 1: 1-2."
+    }
+  ],
+  "captions": {
+    "table": {
+      "position": "above",
+      "style": "Caption",
+      "samples": [
+        {
+          "text": "Table 1. Template sample table caption",
+          "style_id": "Caption",
+          "position": "above"
+        }
+      ]
+    },
+    "figure": {
+      "position": "below",
+      "style": "Caption",
+      "samples": [
+        {
+          "text": "Figure 1. Template sample figure caption",
+          "style_id": "Caption",
+          "position": "below"
+        }
+      ]
+    }
+  },
+  "tables": [
+    {
+      "style": "",
+      "borders": {
+        "top": [
+          "single",
+          "12"
+        ],
+        "left": [
+          "nil",
+          null
+        ],
+        "bottom": [
+          "single",
+          "12"
+        ],
+        "right": [
+          "nil",
+          null
+        ],
+        "insideH": [
+          "nil",
+          null
+        ],
+        "insideV": [
+          "nil",
+          null
+        ]
+      },
+      "rows": 2,
+      "cols": 2
+    }
+  ],
+  "headers": [
+    {
+      "text": "Journal of Synthetic Studies",
+      "section": 0,
+      "has_page_field": false
+    }
+  ],
+  "footers": [
+    {
+      "text": "1",
+      "section": 0,
+      "has_page_field": true
+    }
+  ],
+  "toc": {
+    "has_toc_field": true,
+    "sample": "Table of Contents",
+    "heading_style": ""
+  },
+  "fonts_required": [
+    "Courier",
+    "Times New Roman"
+  ],
+  "fonts_available": {
+    "Courier": true,
+    "Times New Roman": true
+  },
+  "items": [
+    {
+      "id": "page.size",
+      "aspect": "page",
+      "expected": {
+        "width_cm": 21.001,
+        "height_cm": 29.7,
+        "orientation": "portrait"
+      },
+      "check": "page_size",
+      "locator": "sectPr/pgSz",
+      "notes": ""
+    },
+    {
+      "id": "page.margins",
+      "aspect": "page",
+      "expected": {
+        "top_cm": 2.499,
+        "bottom_cm": 2.499,
+        "left_cm": 3.0,
+        "right_cm": 2.499
+      },
+      "check": "page_margins",
+      "locator": "sectPr/pgMar",
+      "notes": ""
+    },
+    {
+      "id": "page.columns",
+      "aspect": "page",
+      "expected": {
+        "columns": 1,
+        "space_cm": 1.27
+      },
+      "check": "page_columns",
+      "locator": "sectPr/cols",
+      "notes": ""
+    },
+    {
+      "id": "style.Normal.font",
+      "aspect": "style:font_ascii",
+      "expected": "Times New Roman",
+      "check": "style_attr",
+      "locator": "styles.xml:Normal/font_ascii",
+      "notes": ""
+    },
+    {
+      "id": "style.Normal.font_eastasia",
+      "aspect": "style:font_eastasia",
+      "expected": "Times New Roman",
+      "check": "style_attr",
+      "locator": "styles.xml:Normal/font_eastasia",
+      "notes": ""
+    },
+    {
+      "id": "style.Normal.size",
+      "aspect": "style:size_pt",
+      "expected": 11.0,
+      "check": "style_attr",
+      "locator": "styles.xml:Normal/size_pt",
+      "notes": ""
+    },
+    {
+      "id": "style.Normal.line_spacing",
+      "aspect": "style:line_spacing_multiple",
+      "expected": 1.5,
+      "check": "style_attr",
+      "locator": "styles.xml:Normal/line_spacing_multiple",
+      "notes": ""
+    },
+    {
+      "id": "style.Normal.space_after",
+      "aspect": "style:space_after_pt",
+      "expected": 6.0,
+      "check": "style_attr",
+      "locator": "styles.xml:Normal/space_after_pt",
+      "notes": ""
+    },
+    {
+      "id": "style.Normal.first_line_indent",
+      "aspect": "style:first_line_indent_cm",
+      "expected": 0.741,
+      "check": "style_attr",
+      "locator": "styles.xml:Normal/first_line_indent_cm",
+      "notes": ""
+    },
+    {
+      "id": "style.Heading1.font",
+      "aspect": "style:font_ascii",
+      "expected": "Times New Roman",
+      "check": "style_attr",
+      "locator": "styles.xml:Heading1/font_ascii",
+      "notes": ""
+    },
+    {
+      "id": "style.Heading1.size",
+      "aspect": "style:size_pt",
+      "expected": 16.0,
+      "check": "style_attr",
+      "locator": "styles.xml:Heading1/size_pt",
+      "notes": ""
+    },
+    {
+      "id": "style.Heading1.bold",
+      "aspect": "style:bold",
+      "expected": true,
+      "check": "style_attr",
+      "locator": "styles.xml:Heading1/bold",
+      "notes": ""
+    },
+    {
+      "id": "style.Heading1.italic",
+      "aspect": "style:italic",
+      "expected": false,
+      "check": "style_attr",
+      "locator": "styles.xml:Heading1/italic",
+      "notes": ""
+    },
+    {
+      "id": "style.Heading1.color",
+      "aspect": "style:color",
+      "expected": "000000",
+      "check": "style_attr",
+      "locator": "styles.xml:Heading1/color",
+      "notes": ""
+    },
+    {
+      "id": "style.Heading1.space_before",
+      "aspect": "style:space_before_pt",
+      "expected": 12.0,
+      "check": "style_attr",
+      "locator": "styles.xml:Heading1/space_before_pt",
+      "notes": ""
+    },
+    {
+      "id": "style.Heading1.space_after",
+      "aspect": "style:space_after_pt",
+      "expected": 6.0,
+      "check": "style_attr",
+      "locator": "styles.xml:Heading1/space_after_pt",
+      "notes": ""
+    },
+    {
+      "id": "style.Heading1.keep_with_next",
+      "aspect": "style:keep_with_next",
+      "expected": true,
+      "check": "style_attr",
+      "locator": "styles.xml:Heading1/keep_with_next",
+      "notes": ""
+    },
+    {
+      "id": "style.Heading1.outline_level",
+      "aspect": "style:outline_level",
+      "expected": 1,
+      "check": "style_attr",
+      "locator": "styles.xml:Heading1/outline_level",
+      "notes": ""
+    },
+    {
+      "id": "heading.level1.style",
+      "aspect": "heading_mapping",
+      "expected": "Heading1",
+      "check": "heading_style_exists",
+      "locator": "styles.xml:Heading1",
+      "notes": ""
+    },
+    {
+      "id": "style.Heading2.font",
+      "aspect": "style:font_ascii",
+      "expected": "Times New Roman",
+      "check": "style_attr",
+      "locator": "styles.xml:Heading2/font_ascii",
+      "notes": ""
+    },
+    {
+      "id": "style.Heading2.size",
+      "aspect": "style:size_pt",
+      "expected": 14.0,
+      "check": "style_attr",
+      "locator": "styles.xml:Heading2/size_pt",
+      "notes": ""
+    },
+    {
+      "id": "style.Heading2.bold",
+      "aspect": "style:bold",
+      "expected": true,
+      "check": "style_attr",
+      "locator": "styles.xml:Heading2/bold",
+      "notes": ""
+    },
+    {
+      "id": "style.Heading2.italic",
+      "aspect": "style:italic",
+      "expected": false,
+      "check": "style_attr",
+      "locator": "styles.xml:Heading2/italic",
+      "notes": ""
+    },
+    {
+      "id": "style.Heading2.color",
+      "aspect": "style:color",
+      "expected": "000000",
+      "check": "style_attr",
+      "locator": "styles.xml:Heading2/color",
+      "notes": ""
+    },
+    {
+      "id": "style.Heading2.space_before",
+      "aspect": "style:space_before_pt",
+      "expected": 10.0,
+      "check": "style_attr",
+      "locator": "styles.xml:Heading2/space_before_pt",
+      "notes": ""
+    },
+    {
+      "id": "style.Heading2.space_after",
+      "aspect": "style:space_after_pt",
+      "expected": 0.0,
+      "check": "style_attr",
+      "locator": "styles.xml:Heading2/space_after_pt",
+      "notes": ""
+    },
+    {
+      "id": "style.Heading2.keep_with_next",
+      "aspect": "style:keep_with_next",
+      "expected": true,
+      "check": "style_attr",
+      "locator": "styles.xml:Heading2/keep_with_next",
+      "notes": ""
+    },
+    {
+      "id": "style.Heading2.outline_level",
+      "aspect": "style:outline_level",
+      "expected": 2,
+      "check": "style_attr",
+      "locator": "styles.xml:Heading2/outline_level",
+      "notes": ""
+    },
+    {
+      "id": "heading.level2.style",
+      "aspect": "heading_mapping",
+      "expected": "Heading2",
+      "check": "heading_style_exists",
+      "locator": "styles.xml:Heading2",
+      "notes": ""
+    },
+    {
+      "id": "style.Heading3.font",
+      "aspect": "style:font_ascii",
+      "expected": "Times New Roman",
+      "check": "style_attr",
+      "locator": "styles.xml:Heading3/font_ascii",
+      "notes": ""
+    },
+    {
+      "id": "style.Heading3.size",
+      "aspect": "style:size_pt",
+      "expected": 12.0,
+      "check": "style_attr",
+      "locator": "styles.xml:Heading3/size_pt",
+      "notes": ""
+    },
+    {
+      "id": "style.Heading3.bold",
+      "aspect": "style:bold",
+      "expected": true,
+      "check": "style_attr",
+      "locator": "styles.xml:Heading3/bold",
+      "notes": ""
+    },
+    {
+      "id": "style.Heading3.color",
+      "aspect": "style:color",
+      "expected": "000000",
+      "check": "style_attr",
+      "locator": "styles.xml:Heading3/color",
+      "notes": ""
+    },
+    {
+      "id": "style.Heading3.space_before",
+      "aspect": "style:space_before_pt",
+      "expected": 10.0,
+      "check": "style_attr",
+      "locator": "styles.xml:Heading3/space_before_pt",
+      "notes": ""
+    },
+    {
+      "id": "style.Heading3.space_after",
+      "aspect": "style:space_after_pt",
+      "expected": 0.0,
+      "check": "style_attr",
+      "locator": "styles.xml:Heading3/space_after_pt",
+      "notes": ""
+    },
+    {
+      "id": "style.Heading3.keep_with_next",
+      "aspect": "style:keep_with_next",
+      "expected": true,
+      "check": "style_attr",
+      "locator": "styles.xml:Heading3/keep_with_next",
+      "notes": ""
+    },
+    {
+      "id": "style.Heading3.outline_level",
+      "aspect": "style:outline_level",
+      "expected": 3,
+      "check": "style_attr",
+      "locator": "styles.xml:Heading3/outline_level",
+      "notes": ""
+    },
+    {
+      "id": "heading.level3.style",
+      "aspect": "heading_mapping",
+      "expected": "Heading3",
+      "check": "heading_style_exists",
+      "locator": "styles.xml:Heading3",
+      "notes": ""
+    },
+    {
+      "id": "style.Heading4.bold",
+      "aspect": "style:bold",
+      "expected": true,
+      "check": "style_attr",
+      "locator": "styles.xml:Heading4/bold",
+      "notes": ""
+    },
+    {
+      "id": "style.Heading4.italic",
+      "aspect": "style:italic",
+      "expected": true,
+      "check": "style_attr",
+      "locator": "styles.xml:Heading4/italic",
+      "notes": ""
+    },
+    {
+      "id": "style.Heading4.color",
+      "aspect": "style:color",
+      "expected": "4F81BD",
+      "check": "style_attr",
+      "locator": "styles.xml:Heading4/color",
+      "notes": ""
+    },
+    {
+      "id": "style.Heading4.space_before",
+      "aspect": "style:space_before_pt",
+      "expected": 10.0,
+      "check": "style_attr",
+      "locator": "styles.xml:Heading4/space_before_pt",
+      "notes": ""
+    },
+    {
+      "id": "style.Heading4.space_after",
+      "aspect": "style:space_after_pt",
+      "expected": 0.0,
+      "check": "style_attr",
+      "locator": "styles.xml:Heading4/space_after_pt",
+      "notes": ""
+    },
+    {
+      "id": "style.Heading4.keep_with_next",
+      "aspect": "style:keep_with_next",
+      "expected": true,
+      "check": "style_attr",
+      "locator": "styles.xml:Heading4/keep_with_next",
+      "notes": ""
+    },
+    {
+      "id": "style.Heading4.outline_level",
+      "aspect": "style:outline_level",
+      "expected": 4,
+      "check": "style_attr",
+      "locator": "styles.xml:Heading4/outline_level",
+      "notes": ""
+    },
+    {
+      "id": "heading.level4.style",
+      "aspect": "heading_mapping",
+      "expected": "Heading4",
+      "check": "heading_style_exists",
+      "locator": "styles.xml:Heading4",
+      "notes": ""
+    },
+    {
+      "id": "style.Title.font",
+      "aspect": "style:font_ascii",
+      "expected": "Times New Roman",
+      "check": "style_attr",
+      "locator": "styles.xml:Title/font_ascii",
+      "notes": ""
+    },
+    {
+      "id": "style.Title.size",
+      "aspect": "style:size_pt",
+      "expected": 20.0,
+      "check": "style_attr",
+      "locator": "styles.xml:Title/size_pt",
+      "notes": ""
+    },
+    {
+      "id": "style.Title.bold",
+      "aspect": "style:bold",
+      "expected": true,
+      "check": "style_attr",
+      "locator": "styles.xml:Title/bold",
+      "notes": ""
+    },
+    {
+      "id": "style.Title.alignment",
+      "aspect": "style:align",
+      "expected": "center",
+      "check": "style_attr",
+      "locator": "styles.xml:Title/align",
+      "notes": ""
+    },
+    {
+      "id": "style.Title.line_spacing",
+      "aspect": "style:line_spacing_multiple",
+      "expected": 1.0,
+      "check": "style_attr",
+      "locator": "styles.xml:Title/line_spacing_multiple",
+      "notes": ""
+    },
+    {
+      "id": "role.title.style",
+      "aspect": "role_mapping",
+      "expected": "Title",
+      "check": "role_style_exists",
+      "locator": "styles.xml:Title",
+      "notes": ""
+    },
+    {
+      "id": "style.Subtitle.font",
+      "aspect": "style:font_ascii",
+      "expected": "Times New Roman",
+      "check": "style_attr",
+      "locator": "styles.xml:Subtitle/font_ascii",
+      "notes": ""
+    },
+    {
+      "id": "style.Subtitle.size",
+      "aspect": "style:size_pt",
+      "expected": 12.0,
+      "check": "style_attr",
+      "locator": "styles.xml:Subtitle/size_pt",
+      "notes": ""
+    },
+    {
+      "id": "style.Subtitle.italic",
+      "aspect": "style:italic",
+      "expected": true,
+      "check": "style_attr",
+      "locator": "styles.xml:Subtitle/italic",
+      "notes": ""
+    },
+    {
+      "id": "style.Subtitle.alignment",
+      "aspect": "style:align",
+      "expected": "center",
+      "check": "style_attr",
+      "locator": "styles.xml:Subtitle/align",
+      "notes": ""
+    },
+    {
+      "id": "role.subtitle.style",
+      "aspect": "role_mapping",
+      "expected": "Subtitle",
+      "check": "role_style_exists",
+      "locator": "styles.xml:Subtitle",
+      "notes": ""
+    },
+    {
+      "id": "style.Reference.font",
+      "aspect": "style:font_ascii",
+      "expected": "Times New Roman",
+      "check": "style_attr",
+      "locator": "styles.xml:Reference/font_ascii",
+      "notes": ""
+    },
+    {
+      "id": "style.Reference.size",
+      "aspect": "style:size_pt",
+      "expected": 10.0,
+      "check": "style_attr",
+      "locator": "styles.xml:Reference/size_pt",
+      "notes": ""
+    },
+    {
+      "id": "style.Reference.line_spacing",
+      "aspect": "style:line_spacing_multiple",
+      "expected": 1.15,
+      "check": "style_attr",
+      "locator": "styles.xml:Reference/line_spacing_multiple",
+      "notes": ""
+    },
+    {
+      "id": "style.Reference.hanging_indent",
+      "aspect": "style:hanging_indent_cm",
+      "expected": 0.75,
+      "check": "style_attr",
+      "locator": "styles.xml:Reference/hanging_indent_cm",
+      "notes": ""
+    },
+    {
+      "id": "style.Reference.left_indent",
+      "aspect": "style:left_indent_cm",
+      "expected": 0.75,
+      "check": "style_attr",
+      "locator": "styles.xml:Reference/left_indent_cm",
+      "notes": ""
+    },
+    {
+      "id": "role.reference.style",
+      "aspect": "role_mapping",
+      "expected": "Reference",
+      "check": "role_style_exists",
+      "locator": "styles.xml:Reference",
+      "notes": ""
+    },
+    {
+      "id": "style.Caption.font",
+      "aspect": "style:font_ascii",
+      "expected": "Times New Roman",
+      "check": "style_attr",
+      "locator": "styles.xml:Caption/font_ascii",
+      "notes": ""
+    },
+    {
+      "id": "style.Caption.size",
+      "aspect": "style:size_pt",
+      "expected": 9.0,
+      "check": "style_attr",
+      "locator": "styles.xml:Caption/size_pt",
+      "notes": ""
+    },
+    {
+      "id": "style.Caption.bold",
+      "aspect": "style:bold",
+      "expected": true,
+      "check": "style_attr",
+      "locator": "styles.xml:Caption/bold",
+      "notes": ""
+    },
+    {
+      "id": "style.Caption.italic",
+      "aspect": "style:italic",
+      "expected": true,
+      "check": "style_attr",
+      "locator": "styles.xml:Caption/italic",
+      "notes": ""
+    },
+    {
+      "id": "style.Caption.alignment",
+      "aspect": "style:align",
+      "expected": "center",
+      "check": "style_attr",
+      "locator": "styles.xml:Caption/align",
+      "notes": ""
+    },
+    {
+      "id": "style.Caption.line_spacing",
+      "aspect": "style:line_spacing_multiple",
+      "expected": 1.0,
+      "check": "style_attr",
+      "locator": "styles.xml:Caption/line_spacing_multiple",
+      "notes": ""
+    },
+    {
+      "id": "role.caption.style",
+      "aspect": "role_mapping",
+      "expected": "Caption",
+      "check": "role_style_exists",
+      "locator": "styles.xml:Caption",
+      "notes": ""
+    },
+    {
+      "id": "caption.table.position",
+      "aspect": "caption_position",
+      "expected": "above",
+      "check": "caption_position",
+      "locator": "template sample paragraphs",
+      "notes": "from template examples"
+    },
+    {
+      "id": "caption.table.style",
+      "aspect": "caption_style",
+      "expected": "Caption",
+      "check": "caption_style",
+      "locator": "styles.xml:Caption",
+      "notes": ""
+    },
+    {
+      "id": "caption.figure.position",
+      "aspect": "caption_position",
+      "expected": "below",
+      "check": "caption_position",
+      "locator": "template sample paragraphs",
+      "notes": "from template examples"
+    },
+    {
+      "id": "caption.figure.style",
+      "aspect": "caption_style",
+      "expected": "Caption",
+      "check": "caption_style",
+      "locator": "styles.xml:Caption",
+      "notes": ""
+    },
+    {
+      "id": "table.style",
+      "aspect": "table",
+      "expected": "TableGrid",
+      "check": "table_style",
+      "locator": "tables in template",
+      "notes": ""
+    },
+    {
+      "id": "table.borders",
+      "aspect": "table",
+      "expected": {
+        "top": [
+          "single",
+          "12"
+        ],
+        "left": [
+          "nil",
+          null
+        ],
+        "bottom": [
+          "single",
+          "12"
+        ],
+        "right": [
+          "nil",
+          null
+        ],
+        "insideH": [
+          "nil",
+          null
+        ],
+        "insideV": [
+          "nil",
+          null
+        ]
+      },
+      "check": "table_borders",
+      "locator": "tblPr/tblBorders",
+      "notes": ""
+    },
+    {
+      "id": "header.text",
+      "aspect": "header",
+      "expected": "Journal of Synthetic Studies",
+      "check": "header_text",
+      "locator": "header*.xml",
+      "notes": ""
+    },
+    {
+      "id": "footer.text",
+      "aspect": "footer",
+      "expected": "1",
+      "check": "footer_text",
+      "locator": "footer*.xml",
+      "notes": ""
+    },
+    {
+      "id": "footer.page_field",
+      "aspect": "footer",
+      "expected": true,
+      "check": "footer_page_field",
+      "locator": "footer*.xml",
+      "notes": ""
+    },
+    {
+      "id": "toc.field",
+      "aspect": "toc",
+      "expected": true,
+      "check": "toc_field",
+      "locator": "template TOC field",
+      "notes": ""
+    }
+  ],
+  "warnings": [],
+  "section_count": 1,
+  "table_borders": {
+    "top": [
+      "single",
+      "12"
+    ],
+    "left": [
+      "nil",
+      null
+    ],
+    "bottom": [
+      "single",
+      "12"
+    ],
+    "right": [
+      "nil",
+      null
+    ],
+    "insideH": [
+      "nil",
+      null
+    ],
+    "insideV": [
+      "nil",
+      null
+    ]
+  },
+  "table_style": "TableGrid"
+}

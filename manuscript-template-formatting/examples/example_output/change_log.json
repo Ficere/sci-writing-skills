@@ -1,0 +1,73 @@
+{
+  "schema": "change-log/v1",
+  "generated_at": "2026-12-18T21:12:51Z",
+  "entries": [
+    {
+      "source": "plan",
+      "action": "Mapped manuscript Heading 1/2 to the template's Heading 1/2 styles",
+      "reason": "style-bound hierarchy"
+    },
+    {
+      "source": "plan",
+      "action": "Moved Table 1 caption above the table and Figure 1 caption below the figure",
+      "reason": "template caption positions"
+    },
+    {
+      "source": "plan",
+      "action": "Set the author line to the Subtitle style",
+      "reason": "template title block"
+    },
+    {
+      "source": "apply",
+      "action": "imported template styles/numbering/page setup/headers/footers into the manuscript document (manuscript stays the base so content parts survive)",
+      "route": "manuscript-base-template-styles"
+    },
+    {
+      "source": "apply",
+      "action": "role→style mapping",
+      "style_changes": {
+        "title": 1,
+        "subtitle": 1,
+        "body": 9,
+        "heading:1": 5,
+        "heading:2": 1,
+        "caption:other": 2,
+        "reference": 2
+      },
+      "role_overrides_used": 1
+    },
+    {
+      "source": "apply",
+      "action": "stripped direct typography so template styles govern",
+      "removed": 3
+    },
+    {
+      "source": "apply",
+      "action": "formatted 1 table(s) (style='Table Grid', three-line)"
+    },
+    {
+      "source": "apply",
+      "action": "moved table caption above 'Table 1. GFP yield in batch and fed-batch runs.'",
+      "reason": "target template caption position"
+    },
+    {
+      "source": "apply",
+      "action": "moved figure caption below 'Figure 1. Volumetric productivity under fed-batch operation.'",
+      "reason": "target template caption position"
+    },
+    {
+      "source": "apply",
+      "action": "reinserted 1 template TOC field paragraph(s) before the first heading; updateFields=True"
+    },
+    {
+      "source": "apply",
+      "action": "allowed edit: 'Running title: Fed-batch CFPS' -> 'Running title: Fed-batch CFPS at bench scale' (template requires the running title to match the full title) in 1 paragraph(s)"
+    },
+    {
+      "source": "render",
+      "action": "render route=pillow-page-preview",
+      "reason": "inspection previews",
+      "pages": 2
+    }
+  ]
+}

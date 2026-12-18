@@ -1,0 +1,32 @@
+{
+  "schema": "uncertainties/v1",
+  "limitations": [
+    "Synthetic selfcheck data; template has a single section so no cover page."
+  ],
+  "uncertainties": [
+    "None for the synthetic case."
+  ],
+  "manual_confirmations": [],
+  "environment": [
+    {
+      "font": "Courier",
+      "available": true
+    },
+    {
+      "font": "Times New Roman",
+      "available": true
+    }
+  ],
+  "missing_fonts": [],
+  "template_warnings": [],
+  "apply_warnings": [],
+  "render_warnings": [],
+  "render_limitations": [
+    "LibreOffice not available: previews are laid out from the template's page size/margins and output styles with Pillow. Approximate; inspect the DOCX in Word for exact line breaks."
+  ],
+  "manual_spec_items": [],
+  "not_applicable_items": [
+    "heading.level3.style",
+    "heading.level4.style"
+  ]
+}

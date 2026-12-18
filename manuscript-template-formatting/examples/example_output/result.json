@@ -1,0 +1,75 @@
+{
+  "case_id": "SYNTH-FMT-01",
+  "status": "ok",
+  "summary": "manuscript matched to template 'template.docx' (route=docx); conformance {'pass': 80, 'not_applicable': 2}; fidelity=ok; 21 paragraphs restyled, 1 tables, 2 captions moved, render=pillow-page-preview, status=ok.",
+  "deliverable": "manuscript_formatted.docx",
+  "spec_checklist": "format_spec_checklist.md",
+  "format_spec": "format_spec_checklist.md",
+  "fact_source_map": "fact_source_map.json",
+  "preserved_facts": "fact_source_map.json",
+  "evidence_map": "fact_source_map.json",
+  "change_log": "change_log.json",
+  "render_record": "render_record.json",
+  "fidelity_report": "fidelity_report.json",
+  "conformance_report": "conformance_report.json",
+  "uncertainties_file": "uncertainties.json",
+  "artifacts": {
+    "manuscript": "manuscript_formatted.docx",
+    "preview_images": [
+      {
+        "page": 1,
+        "file": "preview/page-01.png"
+      },
+      {
+        "page": 2,
+        "file": "preview/page-02.png"
+      }
+    ],
+    "preview_pdf": null,
+    "preview_html": "preview/preview.html",
+    "format_spec": "format_spec.json",
+    "format_spec_checklist": "format_spec_checklist.md",
+    "fact_source_map": "fact_source_map.json",
+    "change_log": "change_log.json",
+    "render_record": "render_record.json",
+    "fidelity_report": "fidelity_report.json",
+    "conformance_report": "conformance_report.json",
+    "uncertainties": "uncertainties.json"
+  },
+  "sources": [
+    {
+      "file": "template.docx",
+      "sha256": "8e8c652f6e2f4c43",
+      "role": "template"
+    },
+    {
+      "file": "manuscript.docx",
+      "sha256": null,
+      "role": "manuscript"
+    }
+  ],
+  "conformance_counts": {
+    "pass": 80,
+    "not_applicable": 2
+  },
+  "fidelity_ok": true,
+  "limitations": [
+    "Synthetic selfcheck data; template has a single section so no cover page."
+  ],
+  "uncertainties": [
+    "None for the synthetic case."
+  ],
+  "partial_reasons": [],
+  "generated_at": "2026-12-18T21:12:51Z",
+  "skill": {
+    "name": "academic-manuscript-template-formatting",
+    "version": "1.0.0"
+  },
+  "run": {
+    "python": "3.12.14",
+    "python_docx": "1.2.0",
+    "route": "manuscript-base-template-styles",
+    "render_route": "pillow-page-preview"
+  },
+  "render": "render_record.json"
+}
