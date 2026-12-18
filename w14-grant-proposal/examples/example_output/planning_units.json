@@ -1,0 +1,34 @@
+{
+ "case_id": "SYN-W14-01",
+ "unit_meaning": "纯组织方方案一致性练习用的规划单位，非货币、非已获资金、非真实申报预算。",
+ "unit_cap": 100,
+ "planning_months": 12,
+ "items": [
+  {
+   "workpackage": "WP1",
+   "goal": "G1",
+   "start_month": 1,
+   "end_month": 4,
+   "units": 30,
+   "task": "制备果胶涂覆隔膜（18 μm）与未涂覆对照，组装扣式电池，在 25 °C、2 A g−1 下循环 120 圈并记录保持率与阻抗。"
+  },
+  {
+   "workpackage": "WP2",
+   "goal": "G2",
+   "start_month": 4,
+   "end_month": 8,
+   "units": 40,
+   "task": "在 0 °C 与 45 °C 下各设涂层与对照两组、每组 n=5，循环 120 圈并测电荷转移电阻，形成温度边界表。"
+  },
+  {
+   "workpackage": "WP3",
+   "goal": "G3",
+   "start_month": 8,
+   "end_month": 12,
+   "units": 20,
+   "task": "将循环延长至 300 圈，采集锌负极形貌与阻抗，核对形貌优势是否维持。"
+  }
+ ],
+ "sum": 90.0,
+ "within_cap": true
+}

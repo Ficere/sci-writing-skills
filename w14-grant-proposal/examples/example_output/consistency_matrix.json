@@ -1,0 +1,95 @@
+{
+ "case_id": "SYN-W14-01",
+ "planning_months": 12,
+ "planning_unit_cap": 100,
+ "goals": [
+  {
+   "id": "G1",
+   "statement": "复核论文作者在 25 °C、2 A g−1 下果胶涂覆隔膜的关键结果，建立可复现基线。",
+   "workpackages": [
+    {
+     "id": "WP1",
+     "task": "制备果胶涂覆隔膜（18 μm）与未涂覆对照，组装扣式电池，在 25 °C、2 A g−1 下循环 120 圈并记录保持率与阻抗。",
+     "start_month": 1,
+     "end_month": 4,
+     "units": 30
+    }
+   ],
+   "milestones": [
+    {
+     "id": "M1",
+     "month": 4,
+     "criterion": "基线复核完成：涂层与对照保持率差值方向与论文作者一致，原始数据与批次记录归档。"
+    }
+   ],
+   "indicators": [
+    {
+     "id": "I1",
+     "metric": "基线复核的 120 圈容量保持率差值（涂层−对照）",
+     "target": "≥ 20 个百分点（论文作者报告 87.3% 对 61.2%）",
+     "window": "第 4 个月",
+     "status": "planned"
+    }
+   ]
+  },
+  {
+   "id": "G2",
+   "statement": "测量 0 °C 与 45 °C 下涂层隔膜与对照隔膜的保持率与阻抗差异，给出温度稳定性边界。",
+   "workpackages": [
+    {
+     "id": "WP2",
+     "task": "在 0 °C 与 45 °C 下各设涂层与对照两组、每组 n=5，循环 120 圈并测电荷转移电阻，形成温度边界表。",
+     "start_month": 4,
+     "end_month": 8,
+     "units": 40
+    }
+   ],
+   "milestones": [
+    {
+     "id": "M2",
+     "month": 8,
+     "criterion": "完成 0 °C 与 45 °C 两组对照测试，温度边界表与阻抗数据可复核。"
+    }
+   ],
+   "indicators": [
+    {
+     "id": "I2",
+     "metric": "0 °C 与 45 °C 下涂层减对照的 120 圈保持率差值及电荷转移电阻差值",
+     "target": "两个温度下保持率差值 > 0 且每组有效电池 n = 5",
+     "window": "第 8 个月",
+     "status": "planned"
+    }
+   ]
+  },
+  {
+   "id": "G3",
+   "statement": "将循环延长至 300 圈，检验形貌与阻抗优势是否维持，并形成边界结论。",
+   "workpackages": [
+    {
+     "id": "WP3",
+     "task": "将循环延长至 300 圈，采集锌负极形貌与阻抗，核对形貌优势是否维持。",
+     "start_month": 8,
+     "end_month": 12,
+     "units": 20
+    }
+   ],
+   "milestones": [
+    {
+     "id": "M3",
+     "month": 12,
+     "criterion": "完成 300 圈循环与形貌、阻抗对照，交付数据表与边界结论。"
+    }
+   ],
+   "indicators": [
+    {
+     "id": "I3",
+     "metric": "300 圈后涂层与对照的保持率比值及锌沉积形貌评分",
+     "target": "保持率比值 ≥ 1.2 且形貌评分优于对照",
+     "window": "第 12 个月",
+     "status": "planned"
+    }
+   ]
+  }
+ ],
+ "note": "指标为未来评估计划（planned），不是已实现结果。"
+}

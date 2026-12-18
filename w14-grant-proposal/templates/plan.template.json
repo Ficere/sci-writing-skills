@@ -1,0 +1,38 @@
+{
+  "boundary_statement": "一句话材料边界声明：本稿仅依据 case 提供的材料与工单；申请人自有前期成果/资源证明/真实资助指南是否提供按 case_brief 填写；未提供时相关表述列为待确认项；所有新研究内容与指标均为拟开展的评估计划。",
+  "goals": [
+    {"id": "G1", "statement": "<有边界、可考核的目标陈述，≥12 汉字>", "workpackages": ["WP1"], "milestones": ["M1"], "indicators": ["I1"]},
+    {"id": "G2", "statement": "<...>", "workpackages": ["WP2"], "milestones": ["M2"], "indicators": ["I2"]},
+    {"id": "G3", "statement": "<...>", "workpackages": ["WP3"], "milestones": ["M3"], "indicators": ["I3"]}
+  ],
+  "workpackages": [
+    {"id": "WP1", "goal": "G1", "task": "<做什么/怎么做/输入输出，≥8 汉字>", "start_month": 1, "end_month": 4, "units": 30},
+    {"id": "WP2", "goal": "G2", "task": "<...>", "start_month": 4, "end_month": 8, "units": 40},
+    {"id": "WP3", "goal": "G3", "task": "<...>", "start_month": 8, "end_month": 12, "units": 20}
+  ],
+  "milestones": [
+    {"id": "M1", "goal": "G1", "month": 4, "criterion": "<可验收的判据，≥8 汉字>"},
+    {"id": "M2", "goal": "G2", "month": 8, "criterion": "<...>"},
+    {"id": "M3", "goal": "G3", "month": 12, "criterion": "<...>"}
+  ],
+  "indicators": [
+    {"id": "I1", "goal": "G1", "metric": "<指标名>", "target": "≥ <数值> <单位>", "window": "第 4 个月", "status": "planned"},
+    {"id": "I2", "goal": "G2", "metric": "<指标名>", "target": "<含数值/比较式>", "window": "第 8 个月", "status": "planned"},
+    {"id": "I3", "goal": "G3", "metric": "<指标名>", "target": "<含数值/比较式>", "window": "第 12 个月", "status": "planned"}
+  ],
+  "risks": [
+    {"id": "R1", "risk": "<风险描述>", "trigger": "<可观察的触发判据>", "alternative": "<备选/止损路径>", "severity": "high"},
+    {"id": "R2", "risk": "<...>", "trigger": "<...>", "alternative": "<...>", "severity": "medium"},
+    {"id": "R3", "risk": "<...>", "trigger": "<...>", "alternative": "<...>", "severity": "medium"}
+  ],
+  "confirmations": [
+    {"id": "C1", "topic": "applicant_preliminary", "question": "<申请人是否有自有前期成果/条件？>", "why": "<不确认的影响>", "owner": "申请人/项目负责人", "status": "open"},
+    {"id": "C2", "topic": "funder_guideline", "question": "<真实资助指南/政策口径是什么？>", "why": "<不确认的影响>", "owner": "科研处/资助机构", "status": "open"},
+    {"id": "C3", "topic": "safety_ethics", "question": "<安全/伦理/设备许可是否齐备？>", "why": "<不确认的影响>", "owner": "<责任角色>", "status": "open"}
+  ],
+  "gaps": [
+    {"id": "GAP1", "item": "<缺什么（申请人的前期成果/资源证明等）>", "handling": "<当前如何处理>", "impact": "<影响>"},
+    {"id": "GAP2", "item": "<真实指南/资源证明缺口>", "handling": "<...>", "impact": "<...>"},
+    {"id": "GAP3", "item": "<材料未报告的科学事实>", "handling": "<...>", "impact": "<...>"}
+  ]
+}

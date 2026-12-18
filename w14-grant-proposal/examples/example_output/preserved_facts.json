@@ -1,0 +1,246 @@
+{
+ "case_id": "SYN-W14-01",
+ "sources": {
+  "paper_title": "Pectin-Derived Separator Coating for Aqueous Zinc-Ion Batteries (SYNTHETIC EXAMPLE)",
+  "paper_id": "SYN-PAPER",
+  "doi": "10.0000/synthetic.example",
+  "source_url": "https://example.invalid/synthetic-paper",
+  "published_paper_ref": "SYN-PAPER",
+  "external_authors": [
+   "M. Example",
+   "L. Demo"
+  ],
+  "note": "源论文/材料的事实与结果归原作者；申请人自有前期成果未随本 case 提供时，不得把原文结果改写为申请人已完成工作。"
+ },
+ "numeric_facts": [
+  {
+   "numbers": [
+    "18",
+    "2032",
+    "2",
+    "2",
+    "1",
+    "1.0",
+    "1.8",
+    "2",
+    "25"
+   ],
+   "quote": "In this work we coated a commercial glass-fiber separator with a pectin-derived layer with a nominal thickness of 18 μm and assembled CR2032 coin cells with zinc foil anodes and MnO2 cathodes. Cells were cycled at a current density of 2 A g−1 between 1.0 and 1.8 V versus Zn/Zn2+ at 25 °C. Electrochemical impedance spectroscopy was recorded after the tenth cycle for each cell.",
+   "source_file": "paper_excerpt.md",
+   "locator": "paper_excerpt.md#p3",
+   "ev": "EV-004"
+  },
+  {
+   "numbers": [
+    "87.3",
+    "120",
+    "61.2",
+    "5",
+    "0.01",
+    "142",
+    "68"
+   ],
+   "quote": "Cells using the pectin-coated separator retained 87.3% of their initial capacity after 120 cycles, compared with 61.2% for the uncoated control (n = 5, p < 0.01). The coated separator also reduced the charge-transfer resistance from 142 Ω to 68 Ω, consistent with a more uniform zinc deposition front.",
+   "source_file": "paper_excerpt.md",
+   "locator": "paper_excerpt.md#p4",
+   "ev": "EV-005"
+  },
+  {
+   "numbers": [
+    "25",
+    "2",
+    "1",
+    "120",
+    "0",
+    "45",
+    "2",
+    "4"
+   ],
+   "quote": "The coating was tested only at 25 °C and at a current density of 2 A g−1. Long-term cycling beyond 120 cycles and behavior at 0 °C or 45 °C were not evaluated in this study, and the chemical composition of the coating after cycling was not analyzed. The pectin used in this work was supplied as a food-grade powder without further purification, and the electrolyte was a 2 M ZnSO4 aqueous solution pr",
+   "source_file": "paper_excerpt.md",
+   "locator": "paper_excerpt.md#p6",
+   "ev": "EV-007"
+  }
+ ],
+ "terminology": [
+  {
+   "term": "The",
+   "count": 3,
+   "first_ev": "EV-005",
+   "first_locator": "paper_excerpt.md#p4"
+  },
+  {
+   "term": "Aqueous",
+   "count": 2,
+   "first_ev": "EV-001",
+   "first_locator": "paper_excerpt.md#p0"
+  },
+  {
+   "term": "Cells",
+   "count": 2,
+   "first_ev": "EV-004",
+   "first_locator": "paper_excerpt.md#p3"
+  },
+  {
+   "term": "EXAMPLE",
+   "count": 2,
+   "first_ev": "EV-001",
+   "first_locator": "paper_excerpt.md#p0"
+  },
+  {
+   "term": "However",
+   "count": 2,
+   "first_ev": "EV-003",
+   "first_locator": "paper_excerpt.md#p2"
+  },
+  {
+   "term": "SYNTHETIC",
+   "count": 2,
+   "first_ev": "EV-001",
+   "first_locator": "paper_excerpt.md#p0"
+  },
+  {
+   "term": "Authors",
+   "count": 1,
+   "first_ev": "EV-002",
+   "first_locator": "paper_excerpt.md#p1"
+  },
+  {
+   "term": "Batteries",
+   "count": 1,
+   "first_ev": "EV-001",
+   "first_locator": "paper_excerpt.md#p0"
+  },
+  {
+   "term": "By",
+   "count": 1,
+   "first_ev": "EV-006",
+   "first_locator": "paper_excerpt.md#p5"
+  },
+  {
+   "term": "CR2032",
+   "count": 1,
+   "first_ev": "EV-004",
+   "first_locator": "paper_excerpt.md#p3"
+  },
+  {
+   "term": "Coating",
+   "count": 1,
+   "first_ev": "EV-001",
+   "first_locator": "paper_excerpt.md#p0"
+  },
+  {
+   "term": "Demo",
+   "count": 1,
+   "first_ev": "EV-002",
+   "first_locator": "paper_excerpt.md#p1"
+  },
+  {
+   "term": "Electrochemical",
+   "count": 1,
+   "first_ev": "EV-004",
+   "first_locator": "paper_excerpt.md#p3"
+  },
+  {
+   "term": "Example",
+   "count": 1,
+   "first_ev": "EV-002",
+   "first_locator": "paper_excerpt.md#p1"
+  },
+  {
+   "term": "In",
+   "count": 1,
+   "first_ev": "EV-004",
+   "first_locator": "paper_excerpt.md#p3"
+  },
+  {
+   "term": "Long-term",
+   "count": 1,
+   "first_ev": "EV-007",
+   "first_locator": "paper_excerpt.md#p6"
+  },
+  {
+   "term": "MATERIAL",
+   "count": 1,
+   "first_ev": "EV-002",
+   "first_locator": "paper_excerpt.md#p1"
+  },
+  {
+   "term": "MnO2",
+   "count": 1,
+   "first_ev": "EV-004",
+   "first_locator": "paper_excerpt.md#p3"
+  },
+  {
+   "term": "Pectin-Derived",
+   "count": 1,
+   "first_ev": "EV-001",
+   "first_locator": "paper_excerpt.md#p0"
+  },
+  {
+   "term": "Post-mortem",
+   "count": 1,
+   "first_ev": "EV-006",
+   "first_locator": "paper_excerpt.md#p5"
+  },
+  {
+   "term": "Prior",
+   "count": 1,
+   "first_ev": "EV-003",
+   "first_locator": "paper_excerpt.md#p2"
+  },
+  {
+   "term": "SEM",
+   "count": 1,
+   "first_ev": "EV-006",
+   "first_locator": "paper_excerpt.md#p5"
+  },
+  {
+   "term": "Separator",
+   "count": 1,
+   "first_ev": "EV-001",
+   "first_locator": "paper_excerpt.md#p0"
+  },
+  {
+   "term": "Skill",
+   "count": 1,
+   "first_ev": "EV-002",
+   "first_locator": "paper_excerpt.md#p1"
+  },
+  {
+   "term": "These",
+   "count": 1,
+   "first_ev": "EV-008",
+   "first_locator": "paper_excerpt.md#p7"
+  },
+  {
+   "term": "This",
+   "count": 1,
+   "first_ev": "EV-002",
+   "first_locator": "paper_excerpt.md#p1"
+  },
+  {
+   "term": "Zinc-Ion",
+   "count": 1,
+   "first_ev": "EV-001",
+   "first_locator": "paper_excerpt.md#p0"
+  },
+  {
+   "term": "Zn/Zn2",
+   "count": 1,
+   "first_ev": "EV-004",
+   "first_locator": "paper_excerpt.md#p3"
+  },
+  {
+   "term": "ZnSO4",
+   "count": 1,
+   "first_ev": "EV-007",
+   "first_locator": "paper_excerpt.md#p6"
+  }
+ ],
+ "preservation_rules": [
+  "正文中的数字、单位、样本量、条件、显著性只在 materials 原文与 plan.json 计划值中出现；",
+  "材料未报告的内容不补写，列入 gaps.json 与正文 [@GAPx]；",
+  "外部论文结果以“论文作者/原研究已报道”归属，拟开展工作以“拟/计划”措辞并标 planned。"
+ ]
+}

@@ -1,0 +1,172 @@
+{
+ "case_id": "SYN-W14-01",
+ "status": "ok",
+ "summary": {
+  "deliverable": "七要素基金申请章节草稿（可编辑 Markdown），附要素对照附录与逐条证据映射",
+  "draft_cjk_chars": 2176,
+  "target_char_range": [
+   1600,
+   2600
+  ],
+  "sections": 7,
+  "evidence_cards_used": 5,
+  "goals": 3,
+  "workpackages": 3,
+  "milestones": 3,
+  "indicators": 3,
+  "risks": 4,
+  "confirmations": 3,
+  "gaps": 3,
+  "planning_units_sum": 90.0,
+  "planning_units_cap": 100,
+  "validation": "PASS"
+ },
+ "deliverable": "grant_draft.md",
+ "preserved_facts": "preserved_facts.json",
+ "evidence_map": "evidence_map.json",
+ "change_log": "change_log.json",
+ "deliverables": {
+  "grant_draft.md": "七要素可编辑章节稿（正文）",
+  "grant_draft_appendix.md": "要素对照附录：矩阵/规划单位/风险/确认项/缺口/来源清单",
+  "evidence_map.json": "关键论断→段落→EV 证据卡（含引文与定位符）三级映射",
+  "consistency_matrix.json": "目标—工作包—里程碑—指标 对应矩阵",
+  "planning_units.json": "规划单位分项与合计（不超上限）",
+  "risks.json": "风险、触发判据与备选路径（≥3）",
+  "confirmations.json": "人工确认项（open，含申请人与资助指南缺口）",
+  "gaps.json": "材料缺口与边界",
+  "preserved_facts.json": "保留的数字/术语/来源元数据（逐条附定位）",
+  "change_log.json": "生成/修改记录、人工确认项与未解决问题",
+  "audit_report.md": "覆盖度、一致性检查与校验结果"
+ },
+ "files": [
+  "grant_draft.md",
+  "grant_draft_appendix.md",
+  "evidence_map.json",
+  "consistency_matrix.json",
+  "planning_units.json",
+  "risks.json",
+  "confirmations.json",
+  "gaps.json",
+  "preserved_facts.json",
+  "change_log.json",
+  "audit_report.md"
+ ],
+ "output_contract": {
+  "case_id": "原样保留",
+  "deliverable": "可编辑的目标文稿/结构化产物",
+  "preserved_facts": "数字、条件、术语和来源不可凭空改变",
+  "evidence_map": "关键论断到来源定位的映射",
+  "change_log": "修改动作、原因、人工确认项和未解决问题"
+ },
+ "contract_field_map": {
+  "case_id": "result.json#case_id",
+  "deliverable": "grant_draft.md",
+  "preserved_facts": "preserved_facts.json",
+  "evidence_map": "evidence_map.json",
+  "change_log": "change_log.json"
+ },
+ "sources": {
+  "input_materials": [
+   {
+    "path": "paper_excerpt.md",
+    "sha256": "b251f063c91913f33dcca7ca74e2fccd24676eac9ec003c7015b7ccb62bb8523",
+    "chars": 2389
+   }
+  ],
+  "source_paper": {
+   "paper_id": "SYN-PAPER",
+   "title": "Pectin-Derived Separator Coating for Aqueous Zinc-Ion Batteries (SYNTHETIC EXAMPLE)",
+   "doi": "10.0000/synthetic.example",
+   "source_url": "https://example.invalid/synthetic-paper"
+  },
+  "external_authors": [
+   "M. Example",
+   "L. Demo"
+  ]
+ },
+ "uncertainty": {
+  "gaps": [
+   {
+    "id": "GAP1",
+    "item": "申请人自有前期成果、设备与资源可用性证明缺失（未随 case 提供）"
+   },
+   {
+    "id": "GAP2",
+    "item": "真实资助机构指南与政策口径缺失（organizer-workorder 不是真实政策）"
+   },
+   {
+    "id": "GAP3",
+    "item": "论文作者未报告 120 圈以上长循环、0 °C 与 45 °C 数据及循环后涂层化学组成"
+   }
+  ],
+  "open_confirmations": [
+   {
+    "id": "C1",
+    "question": "申请人是否拥有自有的前期实验数据以及扣式电池制备与循环测试条件（本 case 未提供任何证明）？"
+   },
+   {
+    "id": "C2",
+    "question": "本次申报所依据的真实资助机构指南、经费口径与评审要求是什么？"
+   },
+   {
+    "id": "C3",
+    "question": "电池拆解与电解液操作是否需要额外的安全审批或专家确认？"
+   }
+  ],
+  "warnings": [
+   "W_NUMBER_NOT_IN_CITED",
+   "W_BOUNDARY_ABSENT",
+   "W_PLAN_ENTITIES_UNREFERENCED"
+  ],
+  "statement": "未提供申请人自有前期成果、真实资助指南与资源证明；相关表述已标为缺口/待确认，未写成已完成事实。所有新研究内容均为拟开展计划。"
+ },
+ "validation": {
+  "status": "PASS",
+  "checks": [
+   {
+    "id": "C01_seven_sections_present",
+    "ok": true,
+    "detail": "found 7/7 sections"
+   },
+   {
+    "id": "C08_no_banned_overclaim",
+    "ok": true,
+    "detail": "0 hits"
+   },
+   {
+    "id": "C09_applicant_ownership_guard",
+    "ok": true,
+    "detail": "0 hits"
+   },
+   {
+    "id": "C02_draft_length",
+    "ok": true,
+    "detail": "2176 CJK chars, target 1600-2600"
+   },
+   {
+    "id": "C03_numbers_traceable",
+    "ok": true,
+    "detail": "0 unsourced numbers"
+   },
+   {
+    "id": "C04_quotes_verbatim",
+    "ok": true,
+    "detail": "0 bad / 5 used cards"
+   }
+  ],
+  "violations": 0,
+  "warnings": 3
+ },
+ "self_check": {
+  "commands": [
+   "python3 scripts/probe_env.py --work /app/work",
+   "python3 scripts/read_case.py --input /input --work /app/work",
+   "python3 scripts/evidence.py --work /app/work",
+   "python3 scripts/validate.py --work /app/work",
+   "python3 scripts/assemble.py --work /app/work --output /app/output"
+  ],
+  "validated_draft_sha256": "4a0a80d4ecb4fbb29d4009350dd0a30034c3b48622d919c47e0505c4baa223da",
+  "validated_plan_sha256": "2f45eb559fb28732ce7f9e6480ef8ec3004bcce81cdc139bd61cde4cf7c0628c",
+  "output_draft_sha256": "54c527409a73b5cb38aed4d6b2032a35d8df0947327f8381b0c445cd1b527f93"
+ }
+}

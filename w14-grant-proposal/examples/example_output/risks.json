@@ -1,0 +1,33 @@
+{
+ "case_id": "SYN-W14-01",
+ "risks": [
+  {
+   "id": "R1",
+   "risk": "基线复核的保持率差值方向与论文作者相反",
+   "trigger": "WP1 的涂层减对照保持率差值 < 0",
+   "alternative": "暂停 WP2，核查隔膜批次、浆料配比与电解液配制记录后重做一批",
+   "severity": "high"
+  },
+  {
+   "id": "R2",
+   "risk": "0 °C 或 45 °C 下有效电池数不足",
+   "trigger": "任一温度点有效电池数 < n = 5",
+   "alternative": "先补样至 n = 5 再继续该温度点，必要时把 WP2 延长 1 个月",
+   "severity": "medium"
+  },
+  {
+   "id": "R3",
+   "risk": "循环测试设备排队导致关键节点延期",
+   "trigger": "任一工作包关键节点延期超过 1 个月",
+   "alternative": "压缩 WP3 的形貌表征批次，优先保证循环与阻抗数据",
+   "severity": "medium"
+  },
+  {
+   "id": "R4",
+   "risk": "电池拆解时电解液暴露或样品污染",
+   "trigger": "拆解样品出现异常变色或污染",
+   "alternative": "按实验室 SOP 隔离该批次并重做拆解，必要时请安全负责人确认",
+   "severity": "high"
+  }
+ ]
+}

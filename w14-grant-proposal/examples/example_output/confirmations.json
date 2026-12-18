@@ -1,0 +1,30 @@
+{
+ "case_id": "SYN-W14-01",
+ "confirmations": [
+  {
+   "id": "C1",
+   "topic": "applicant_preliminary",
+   "question": "申请人是否拥有自有的前期实验数据以及扣式电池制备与循环测试条件（本 case 未提供任何证明）？",
+   "why": "工单声明未提供申请人自有前期成果与资源证明；若没有，研究基础一节不能引用为已完成工作。",
+   "owner": "申请人/项目负责人",
+   "status": "open"
+  },
+  {
+   "id": "C2",
+   "topic": "funder_guideline",
+   "question": "本次申报所依据的真实资助机构指南、经费口径与评审要求是什么？",
+   "why": "工单明确 organizer-workorder 不是真实资助政策；预算与考核口径须按真实指南复核。",
+   "owner": "科研处/资助机构",
+   "status": "open"
+  },
+  {
+   "id": "C3",
+   "topic": "safety_ethics",
+   "question": "电池拆解与电解液操作是否需要额外的安全审批或专家确认？",
+   "why": "涉及电解液暴露与样品污染风险，须按所在单位安全制度确认后再执行。",
+   "owner": "实验室安全负责人",
+   "status": "open"
+  }
+ ],
+ "policy": "open 项在人工确认前不得在正文写成已确认事实。"
+}

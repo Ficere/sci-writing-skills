@@ -1,0 +1,50 @@
+{
+  "case_id": "<原样保留 case_brief.json#case_id>",
+  "status": "ok | ok_with_notes | partial",
+  "deliverable": "grant_draft.md",
+  "preserved_facts": "preserved_facts.json",
+  "evidence_map": "evidence_map.json",
+  "change_log": "change_log.json",
+  "summary": {
+    "deliverable": "七要素基金申请章节草稿（可编辑 Markdown）+ 要素对照附录 + 逐条证据映射",
+    "draft_cjk_chars": 0,
+    "target_char_range": [1600, 2600],
+    "sections": 7,
+    "evidence_cards_used": 0,
+    "goals": 3,
+    "workpackages": 3,
+    "milestones": 3,
+    "indicators": 3,
+    "risks": 3,
+    "confirmations": 2,
+    "gaps": 1,
+    "planning_units_sum": 0,
+    "planning_units_cap": 100,
+    "validation": "PASS"
+  },
+  "deliverables": {
+    "grant_draft.md": "七要素可编辑章节稿（正文）",
+    "grant_draft_appendix.md": "要素对照附录",
+    "evidence_map.json": "三级证据映射",
+    "consistency_matrix.json": "目标—工作包—里程碑—指标矩阵",
+    "planning_units.json": "规划单位分项与合计",
+    "risks.json": "风险与备选",
+    "confirmations.json": "人工确认项（open）",
+    "gaps.json": "材料缺口",
+    "preserved_facts.json": "保留的数字/术语/来源元数据",
+    "change_log.json": "生成与修改记录",
+    "audit_report.md": "覆盖度与校验报告"
+  },
+  "files": ["<同上 11 个文件>"],
+  "output_contract": {"case_id": "原样保留", "deliverable": "...", "preserved_facts": "...", "evidence_map": "...", "change_log": "..."},
+  "contract_field_map": {"deliverable": "grant_draft.md"},
+  "sources": {"input_materials": [], "source_paper": {}, "external_authors": []},
+  "uncertainty": {
+    "gaps": [{"id": "GAP1", "item": "..."}],
+    "open_confirmations": [{"id": "C1", "question": "..."}],
+    "warnings": [],
+    "statement": "未提供申请人自有前期成果、真实资助指南与资源证明；相关表述已标为缺口/待确认，未写成已完成事实。所有新研究内容均为拟开展计划。"
+  },
+  "validation": {"status": "PASS", "checks": [], "violations": 0, "warnings": 0},
+  "self_check": {"commands": [], "validated_draft_sha256": "", "output_draft_sha256": ""}
+}

@@ -1,0 +1,73 @@
+{
+ "case_id": "SYN-W14-01",
+ "material_version": "synthetic-example.selfcheck.v1",
+ "generated_at_utc": "2026-12-18T21:10:19Z",
+ "actions": [
+  {
+   "what": "读取 case 与工单",
+   "by": "read_case.py",
+   "detail": "七要素 7 节；正文 [1600, 2600] 汉字；规划期 12 月、单位上限 100；申请人自有前期成果已提供=False，真实资助指南已提供=False"
+  },
+  {
+   "what": "抽取材料文本并建证据卡",
+   "by": "read_case.py + evidence.py",
+   "detail": "材料 1 个文件；EV 卡 8 张（逐字引文 + 定位符）"
+  },
+  {
+   "what": "撰写七要素草稿",
+   "by": "agent (this run)",
+   "detail": "正文 2176 汉字；引用 EV 卡 5 张；有锚点段落 7/7"
+  },
+  {
+   "what": "构建计划一致性（目标/工作包/里程碑/指标/风险/确认/缺口）",
+   "by": "agent (this run)",
+   "detail": "目标 3、工作包 3、里程碑 3、指标 3、风险 4、确认项 3、缺口 3；规划单位合计 90/100"
+  },
+  {
+   "what": "自动校验",
+   "by": "validate.py",
+   "detail": "status=PASS；violations=0；warnings=3"
+  },
+  {
+   "what": "组装交付",
+   "by": "assemble.py",
+   "detail": "grant_draft.md + appendix + evidence_map + matrix + units + risks + confirmations + gaps + preserved_facts + result.json"
+  }
+ ],
+ "agent_edits": [],
+ "human_confirmations": [
+  {
+   "id": "C1",
+   "question": "申请人是否拥有自有的前期实验数据以及扣式电池制备与循环测试条件（本 case 未提供任何证明）？",
+   "owner": "申请人/项目负责人",
+   "status": "open"
+  },
+  {
+   "id": "C2",
+   "question": "本次申报所依据的真实资助机构指南、经费口径与评审要求是什么？",
+   "owner": "科研处/资助机构",
+   "status": "open"
+  },
+  {
+   "id": "C3",
+   "question": "电池拆解与电解液操作是否需要额外的安全审批或专家确认？",
+   "owner": "实验室安全负责人",
+   "status": "open"
+  }
+ ],
+ "unresolved": [
+  "GAP1: 申请人自有前期成果、设备与资源可用性证明缺失（未随 case 提供）",
+  "GAP2: 真实资助机构指南与政策口径缺失（organizer-workorder 不是真实政策）",
+  "GAP3: 论文作者未报告 120 圈以上长循环、0 °C 与 45 °C 数据及循环后涂层化学组成"
+ ],
+ "unresolved_notes": [],
+ "assumptions": [
+  "正文只使用本 case 提供的材料与工单数值；未联网补写。",
+  "计划数值（规划单位、月份、指标阈值）是拟开展的计划值，不是已得结果。"
+ ],
+ "warnings": [
+  "W_NUMBER_NOT_IN_CITED @ draft",
+  "W_BOUNDARY_ABSENT @ plan.boundary_statement",
+  "W_PLAN_ENTITIES_UNREFERENCED @ draft"
+ ]
+}
