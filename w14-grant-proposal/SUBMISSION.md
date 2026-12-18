@@ -56,7 +56,7 @@ Agent 写 `plan.json`（3 目标各绑 WP/M/I、units 合计 90/100、风险 4�
 - 七节正文 2176 汉字（工单 1600–2600），7/7 段落有锚点，引用 5 张 EV 卡，27 条句级 claims；
 - 证据卡 8 张全部逐字回查材料通过；数字检查 0 个无来源；`plan.json` 3 目标 / 3 WP / 3 里程碑 /
   3 指标 / 4 风险 / 3 确认 / 3 缺口，units 合计 90 ≤ 100；
-- 12 个交付物非空；`result.json` 含 `case_id` 与 5 个合同字段；`evidence_map.json` 的
+- 12 个交付物非空；`result.json` 含 `case_id` 与其余 4 个合同字段（合同共 5 键）；`evidence_map.json` 的
   paragraphs 与 claims 对齐；`preserved_facts.json` 3 组数字事实 + 29 个术语；
 - **13 个负例**逐个确认报出预期错误码：编造数字 99.9→`E_UNSOURCED_NUMBER`、缺节、国际领先→
   `E_OVERCLAIM`、无锚点段、未定义锚点、units 超上限、引文被改→`E_QUOTE_NOT_IN_SOURCE`、
