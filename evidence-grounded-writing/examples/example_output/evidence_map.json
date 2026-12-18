@@ -1,0 +1,112 @@
+{
+  "schema": "claim-evidence-map/v1",
+  "case_id": "SYNTH-WRITE-01",
+  "claim_to_sentence": [
+    {
+      "claim_id": "C01",
+      "draft_sentence": "In the SYNTH-1 randomized trial, 42% of participants in the fed-batch arm achieved the primary endpoint compared with 28% in the control arm (n = 120) [1].",
+      "strength": "strong",
+      "status": "supported",
+      "sources": [
+        {
+          "source_id": "S01",
+          "ref_number": 1,
+          "locator": "S01 b0004",
+          "block": "b0004",
+          "quote": "At 12 weeks, 42% of participants in the fed-batch arm achieved the primary endpoint compared with 28% in the control arm (n = 120).",
+          "support_scope": "supports"
+        }
+      ]
+    },
+    {
+      "claim_id": "C02",
+      "draft_sentence": "In a prospective cohort of 2,400 adults, the fed-batch intervention was associated with a 15% lower risk of the secondary outcome [2].",
+      "strength": "moderate",
+      "status": "supported",
+      "sources": [
+        {
+          "source_id": "S02",
+          "ref_number": 2,
+          "locator": "S02 b0004",
+          "block": "b0004",
+          "quote": "The fed-batch intervention was associated with a 15% lower risk of the secondary outcome (n = 2,400).",
+          "support_scope": "supports"
+        }
+      ]
+    },
+    {
+      "claim_id": "C03",
+      "draft_sentence": "Improvement in the membrane-target subgroup was a 3% non-significant difference in the trial [1].",
+      "strength": "weak",
+      "status": "partially_supported",
+      "sources": [
+        {
+          "source_id": "S01",
+          "ref_number": 1,
+          "locator": "S01 b0010",
+          "block": "b0010",
+          "quote": "Improvement in the membrane-target subgroup was a 3% non-significant difference.",
+          "support_scope": "partially_supports"
+        }
+      ]
+    },
+    {
+      "claim_id": "C04",
+      "draft_sentence": "An 18-patient nested case series showed no benefit, but its small size and single centre limit inference [2].",
+      "strength": "weak",
+      "status": "supported",
+      "sources": [
+        {
+          "source_id": "S02",
+          "ref_number": 2,
+          "locator": "S02 b0004",
+          "block": "b0004",
+          "quote": "A nested case series of 18 patients showed no benefit; its small size and single centre limit inference.",
+          "support_scope": "supports"
+        }
+      ]
+    },
+    {
+      "claim_id": "C05",
+      "draft_sentence": "The intervention reduces mortality in children under five.",
+      "strength": "insufficient",
+      "status": "unsupported",
+      "sources": []
+    }
+  ],
+  "conflicts": [
+    {
+      "topic": "consistency of benefit between trial/cohort and the nested case series",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C04"
+      ],
+      "description": "The trial and cohort report benefit for their endpoints, while the 18-patient nested case series reported no benefit.",
+      "resolution": "Treat the case series as weak inconsistent evidence; its small size and single centre limit inference.",
+      "sources": [
+        {
+          "source_id": "S01",
+          "block": "b0004",
+          "quote": "At 12 weeks, 42% of participants in the fed-batch arm achieved the primary endpoint compared with 28% in the control arm (n = 120)."
+        },
+        {
+          "source_id": "S02",
+          "block": "b0004",
+          "quote": "A nested case series of 18 patients showed no benefit; its small size and single centre limit inference."
+        }
+      ]
+    }
+  ],
+  "coverage": {
+    "claims": 5,
+    "claims_in_draft": 4,
+    "claims_with_evidence": 4,
+    "evidence_rows": 4,
+    "references": 2,
+    "sources_cited": [
+      "S01",
+      "S02"
+    ]
+  }
+}

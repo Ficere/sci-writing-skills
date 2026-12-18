@@ -1,0 +1,118 @@
+{
+  "schema": "preserved-facts/v1",
+  "case_id": "SYNTH-WRITE-01",
+  "policy": "numbers, conditions, terminology and citations in the draft must come from the cited sources; no new facts outside the sources",
+  "numeric_facts_total": 7,
+  "numeric_facts_missing": 0,
+  "facts": [
+    {
+      "fact": "42%",
+      "claim_id": "C01",
+      "draft_sentence": "In the SYNTH-1 randomized trial, 42% of participants in the fed-batch arm achieved the primary endpoint compared with 28% in the control arm (n = 120) [1].",
+      "source_id": "S01",
+      "block": "b0004",
+      "locator": null,
+      "quote": "At 12 weeks, 42% of participants in the fed-batch arm achieved the primary endpoint compared with 28% in the control arm (n = 120).",
+      "in_evidence_quote": true,
+      "grounded": true
+    },
+    {
+      "fact": "28%",
+      "claim_id": "C01",
+      "draft_sentence": "In the SYNTH-1 randomized trial, 42% of participants in the fed-batch arm achieved the primary endpoint compared with 28% in the control arm (n = 120) [1].",
+      "source_id": "S01",
+      "block": "b0004",
+      "locator": null,
+      "quote": "At 12 weeks, 42% of participants in the fed-batch arm achieved the primary endpoint compared with 28% in the control arm (n = 120).",
+      "in_evidence_quote": true,
+      "grounded": true
+    },
+    {
+      "fact": "120",
+      "claim_id": "C01",
+      "draft_sentence": "In the SYNTH-1 randomized trial, 42% of participants in the fed-batch arm achieved the primary endpoint compared with 28% in the control arm (n = 120) [1].",
+      "source_id": "S01",
+      "block": "b0004",
+      "locator": null,
+      "quote": "At 12 weeks, 42% of participants in the fed-batch arm achieved the primary endpoint compared with 28% in the control arm (n = 120).",
+      "in_evidence_quote": true,
+      "grounded": true
+    },
+    {
+      "fact": "400",
+      "claim_id": "C02",
+      "draft_sentence": "In a prospective cohort of 2,400 adults, the fed-batch intervention was associated with a 15% lower risk of the secondary outcome [2].",
+      "source_id": "S02",
+      "block": "b0004",
+      "locator": null,
+      "quote": "The fed-batch intervention was associated with a 15% lower risk of the secondary outcome (n = 2,400).",
+      "in_evidence_quote": true,
+      "grounded": true
+    },
+    {
+      "fact": "15%",
+      "claim_id": "C02",
+      "draft_sentence": "In a prospective cohort of 2,400 adults, the fed-batch intervention was associated with a 15% lower risk of the secondary outcome [2].",
+      "source_id": "S02",
+      "block": "b0004",
+      "locator": null,
+      "quote": "The fed-batch intervention was associated with a 15% lower risk of the secondary outcome (n = 2,400).",
+      "in_evidence_quote": true,
+      "grounded": true
+    },
+    {
+      "fact": "3%",
+      "claim_id": "C03",
+      "draft_sentence": "Improvement in the membrane-target subgroup was a 3% non-significant difference in the trial [1].",
+      "source_id": "S01",
+      "block": "b0010",
+      "locator": null,
+      "quote": "Improvement in the membrane-target subgroup was a 3% non-significant difference.",
+      "in_evidence_quote": true,
+      "grounded": true
+    },
+    {
+      "fact": "18",
+      "claim_id": "C04",
+      "draft_sentence": "An 18-patient nested case series showed no benefit, but its small size and single centre limit inference [2].",
+      "source_id": "S02",
+      "block": "b0004",
+      "locator": null,
+      "quote": "A nested case series of 18 patients showed no benefit; its small size and single centre limit inference.",
+      "in_evidence_quote": true,
+      "grounded": true
+    }
+  ],
+  "claims_summary": [
+    {
+      "claim_id": "C01",
+      "status": "supported",
+      "strength": "strong",
+      "caveat": "Based on one single-blind trial."
+    },
+    {
+      "claim_id": "C02",
+      "status": "supported",
+      "strength": "moderate",
+      "caveat": "Observational association; residual confounding cannot be excluded."
+    },
+    {
+      "claim_id": "C03",
+      "status": "partially_supported",
+      "strength": "weak",
+      "caveat": "Subgroup analysis was small and underpowered; do not generalize."
+    },
+    {
+      "claim_id": "C04",
+      "status": "supported",
+      "strength": "weak",
+      "caveat": "Small single-centre case series; weak evidence that may reflect case selection."
+    },
+    {
+      "claim_id": "C05",
+      "status": "unsupported",
+      "strength": "insufficient",
+      "caveat": ""
+    }
+  ]
+}

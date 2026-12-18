@@ -1,0 +1,41 @@
+{
+  "ok": true,
+  "errors": [],
+  "warnings": [
+    {
+      "code": "R4_SCOPE",
+      "message": "claim C05: insufficient -> Add a caveat/scope qualifier (sample, design, population, replication) to claims graded weak/insufficient."
+    }
+  ],
+  "stats": {
+    "claims": 5,
+    "evidence": 4,
+    "strengths": {
+      "strong": 1,
+      "moderate": 1,
+      "weak": 2,
+      "insufficient": 1
+    },
+    "statuses": {
+      "supported": 3,
+      "partially_supported": 1,
+      "unsupported": 1
+    },
+    "sources_cited": [
+      "S01",
+      "S02"
+    ]
+  },
+  "references": [
+    {
+      "n": 1,
+      "source_id": "S01",
+      "metadata_status": "complete"
+    },
+    {
+      "n": 2,
+      "source_id": "S02",
+      "metadata_status": "complete"
+    }
+  ]
+}

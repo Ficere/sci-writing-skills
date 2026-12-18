@@ -1,0 +1,42 @@
+[
+  {
+    "ref_number": 1,
+    "ref_id": "R01",
+    "source_id": "S01",
+    "file": "paper1.md",
+    "sha256": "9b3b4171ff3d1a7f",
+    "title": "Synthetic Fed-Batch Trial of Protein Supplementation",
+    "authors": "Jane Doe, John Smith",
+    "year": 2024,
+    "venue": "Journal of Synthetic Evidence, 2024",
+    "doi": "10.1234/synth.2024.001",
+    "metadata_status": "complete",
+    "missing_fields": [],
+    "needs_manual_check": false,
+    "design_hints": [
+      "randomized controlled trial"
+    ],
+    "citation": "Jane Doe, John Smith. (2024). Synthetic Fed-Batch Trial of Protein Supplementation. Journal of Synthetic Evidence, 2024. https://doi.org/10.1234/synth.2024.001"
+  },
+  {
+    "ref_number": 2,
+    "ref_id": "R02",
+    "source_id": "S02",
+    "file": "paper2.md",
+    "sha256": "260cf0b21bf88e22",
+    "title": "Prospective Cohort of Protein Supplementation and Secondary Outcomes",
+    "authors": "Prospective Cohort of Protein Supplementation and Secondary Outcomes",
+    "year": 2023,
+    "venue": "Journal of Synthetic Epidemiology, 2023",
+    "doi": "10.1234/synth.2023.002",
+    "metadata_status": "complete",
+    "missing_fields": [],
+    "needs_manual_check": false,
+    "design_hints": [
+      "cohort",
+      "case series",
+      "prospective"
+    ],
+    "citation": "Prospective Cohort of Protein Supplementation and Secondary Outcomes. (2023). Prospective Cohort of Protein Supplementation and Secondary Outcomes. Journal of Synthetic Epidemiology, 2023. https://doi.org/10.1234/synth.2023.002"
+  }
+]

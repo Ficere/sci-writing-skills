@@ -1,0 +1,86 @@
+{
+  "schema": "claims/v1",
+  "case_id": "REPLACE-WITH-case.json.case_id",
+  "writing_task": {
+    "genre": "discussion",
+    "audience": "who will read this (e.g. clinicians, reviewers, students)",
+    "word_limit": 250,
+    "language": "en",
+    "deliverable_name": "draft.md",
+    "required_sections": ["Discussion", "Limitations"],
+    "required_terms": []
+  },
+  "claims": [
+    {
+      "id": "C01",
+      "text": "The claim in one sentence (used for the evidence table).",
+      "draft_sentence": "The exact sentence that appears in draft.md, including its [1] citation marker.",
+      "section": "Discussion",
+      "type": "empirical",
+      "strength": "strong",
+      "status": "supported",
+      "in_draft": true,
+      "strength_rationale": {
+        "design_grade": "high",
+        "replication": "single",
+        "consistency": "consistent",
+        "sample": "adequate",
+        "design_note": "randomized controlled trial, 120 participants, three sites",
+        "limitations": ["Single trial, single-blind, short follow-up."]
+      },
+      "evidence": [
+        {
+          "source_id": "S01",
+          "block": "b0012",
+          "quote": "Verbatim sentence(s) copied from the source block (no paraphrase).",
+          "support_scope": "supports",
+          "note": "Why this quote supports the claim (which result, numbers, control)."
+        }
+      ],
+      "caveat": "One-trial, single-blind evidence."
+    },
+    {
+      "id": "C02",
+      "text": "A claim the supplied sources do not support (kept out of the draft).",
+      "draft_sentence": "Sentence that must NOT appear in draft.md.",
+      "section": "not in draft",
+      "type": "clinical",
+      "strength": "insufficient",
+      "status": "unsupported",
+      "in_draft": false,
+      "evidence_gap": "What evidence is missing (no source enrolled this population / no data).",
+      "strength_rationale": {
+        "design_grade": "unclear",
+        "replication": "unknown",
+        "consistency": "unknown",
+        "sample": "unknown",
+        "design_note": "no evidence in the supplied sources",
+        "limitations": ["No relevant population or outcome in either source."]
+      },
+      "evidence": []
+    }
+  ],
+  "conflicts": [
+    {
+      "topic": "topic on which sources disagree",
+      "claim_ids": ["C01"],
+      "description": "Who reports what, with what design.",
+      "resolution": "How the draft treats the conflict (which evidence is weaker and why).",
+      "sources": [
+        {"source_id": "S01", "block": "b0012", "quote": "Verbatim quote from source A."},
+        {"source_id": "S02", "block": "b0020", "quote": "Verbatim quote from source B."}
+      ]
+    }
+  ],
+  "substantive_exemptions": [
+    "Transition/synthesis sentences that intentionally define no factual claim (must match draft sentences verbatim)."
+  ],
+  "edits": [
+    {"from": "original clause", "to": "revised clause", "reason": "only if the task asks you to revise existing text", "claim_id": "C01"}
+  ],
+  "change_log": [
+    {"action": "Framed the trial result as efficacy and the cohort result as observational association", "reason": "different designs; no causal wording for the cohort"}
+  ],
+  "limitations": ["Real limits of the supplied evidence base."],
+  "uncertainties": ["What remains unresolved or needs manual verification."]
+}

@@ -1,0 +1,200 @@
+{
+  "schema": "claims/v1",
+  "case_id": "SYNTH-WRITE-01",
+  "writing_task": {
+    "genre": "discussion",
+    "audience": "clinicians and nutrition researchers",
+    "word_limit": 132,
+    "language": "en",
+    "deliverable_name": "draft.md",
+    "required_sections": [
+      "Discussion",
+      "Limitations"
+    ]
+  },
+  "claims": [
+    {
+      "id": "C01",
+      "text": "In the SYNTH-1 trial the primary endpoint was met by more participants on fed-batch supplementation.",
+      "draft_sentence": "In the SYNTH-1 randomized trial, 42% of participants in the fed-batch arm achieved the primary endpoint compared with 28% in the control arm (n = 120) [1].",
+      "section": "Discussion",
+      "type": "empirical",
+      "strength": "strong",
+      "status": "supported",
+      "strength_rationale": {
+        "design_grade": "high",
+        "replication": "single",
+        "consistency": "consistent",
+        "sample": "adequate",
+        "design_note": "randomized controlled trial (SYNTH-1), 120 participants, three sites",
+        "limitations": [
+          "Single trial, single-blind, 12-week follow-up."
+        ]
+      },
+      "evidence": [
+        {
+          "source_id": "S01",
+          "block": "b0004",
+          "quote": "At 12 weeks, 42% of participants in the fed-batch arm achieved the primary endpoint compared with 28% in the control arm (n = 120).",
+          "support_scope": "supports",
+          "note": "Primary endpoint result of the randomized trial, with the control arm and n."
+        }
+      ],
+      "caveat": "Based on one single-blind trial."
+    },
+    {
+      "id": "C02",
+      "text": "A prospective cohort found lower risk of the secondary outcome with fed-batch supplementation.",
+      "draft_sentence": "In a prospective cohort of 2,400 adults, the fed-batch intervention was associated with a 15% lower risk of the secondary outcome [2].",
+      "section": "Discussion",
+      "type": "comparative",
+      "strength": "moderate",
+      "status": "supported",
+      "strength_rationale": {
+        "design_grade": "moderate",
+        "replication": "single",
+        "consistency": "consistent",
+        "sample": "adequate",
+        "design_note": "prospective cohort of 2,400 adults",
+        "limitations": [
+          "Exposure was self-reported and residual confounding is possible."
+        ]
+      },
+      "evidence": [
+        {
+          "source_id": "S02",
+          "block": "b0004",
+          "quote": "The fed-batch intervention was associated with a 15% lower risk of the secondary outcome (n = 2,400).",
+          "support_scope": "supports",
+          "note": "Cohort association for the secondary outcome; observational, not causal."
+        }
+      ],
+      "caveat": "Observational association; residual confounding cannot be excluded."
+    },
+    {
+      "id": "C03",
+      "text": "The membrane-target subgroup result was uncertain.",
+      "draft_sentence": "Improvement in the membrane-target subgroup was a 3% non-significant difference in the trial [1].",
+      "section": "Discussion",
+      "type": "empirical",
+      "strength": "weak",
+      "status": "partially_supported",
+      "strength_rationale": {
+        "design_grade": "moderate",
+        "replication": "single",
+        "consistency": "mixed",
+        "sample": "small",
+        "design_note": "subgroup analysis of the same trial",
+        "limitations": [
+          "The membrane-target subgroup analysis was underpowered.",
+          "The subgroup difference was only 3% and non-significant."
+        ]
+      },
+      "evidence": [
+        {
+          "source_id": "S01",
+          "block": "b0010",
+          "quote": "Improvement in the membrane-target subgroup was a 3% non-significant difference.",
+          "support_scope": "partially_supports",
+          "note": "The subgroup difference is small and non-significant; no subgroup claim can be made."
+        }
+      ],
+      "caveat": "Subgroup analysis was small and underpowered; do not generalize."
+    },
+    {
+      "id": "C04",
+      "text": "A nested case series found no benefit, with limited inference due to size and single centre.",
+      "draft_sentence": "An 18-patient nested case series showed no benefit, but its small size and single centre limit inference [2].",
+      "section": "Discussion",
+      "type": "empirical",
+      "strength": "weak",
+      "status": "supported",
+      "strength_rationale": {
+        "design_grade": "low",
+        "replication": "single",
+        "consistency": "mixed",
+        "sample": "small",
+        "design_note": "nested case series of 18 patients",
+        "limitations": [
+          "Nested case series included only 18 patients from a single centre."
+        ]
+      },
+      "evidence": [
+        {
+          "source_id": "S02",
+          "block": "b0004",
+          "quote": "A nested case series of 18 patients showed no benefit; its small size and single centre limit inference.",
+          "support_scope": "supports",
+          "note": "The case series reports no benefit and its own size/single-centre limits."
+        }
+      ],
+      "caveat": "Small single-centre case series; weak evidence that may reflect case selection."
+    },
+    {
+      "id": "C05",
+      "text": "The intervention reduces mortality in children under five.",
+      "draft_sentence": "The intervention reduces mortality in children under five.",
+      "section": "not in draft",
+      "type": "clinical",
+      "strength": "insufficient",
+      "status": "unsupported",
+      "in_draft": false,
+      "evidence_gap": "No source enrolled children and no mortality data were reported.",
+      "strength_rationale": {
+        "design_grade": "unclear",
+        "replication": "unknown",
+        "consistency": "unknown",
+        "sample": "unknown",
+        "design_note": "no evidence in the supplied sources",
+        "limitations": [
+          "No pediatric participants were enrolled in either source."
+        ]
+      },
+      "evidence": []
+    }
+  ],
+  "conflicts": [
+    {
+      "topic": "consistency of benefit between trial/cohort and the nested case series",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C04"
+      ],
+      "description": "The trial and cohort report benefit for their endpoints, while the 18-patient nested case series reported no benefit.",
+      "resolution": "Treat the case series as weak inconsistent evidence; its small size and single centre limit inference.",
+      "sources": [
+        {
+          "source_id": "S01",
+          "block": "b0004",
+          "quote": "At 12 weeks, 42% of participants in the fed-batch arm achieved the primary endpoint compared with 28% in the control arm (n = 120)."
+        },
+        {
+          "source_id": "S02",
+          "block": "b0004",
+          "quote": "A nested case series of 18 patients showed no benefit; its small size and single centre limit inference."
+        }
+      ]
+    }
+  ],
+  "substantive_exemptions": [
+    "Protein supplementation is increasingly used to support muscle function in older adults.",
+    "These findings should be interpreted with caution because the evidence base mixes one single-blind trial, one observational cohort, and a very small case series."
+  ],
+  "change_log": [
+    {
+      "action": "Framed the trial result as efficacy and the cohort result as observational association",
+      "reason": "different designs; avoid causal wording for the cohort"
+    },
+    {
+      "action": "Downgraded the subgroup claim to weak and kept a caveat",
+      "reason": "underpowered subgroup, 3% non-significant difference"
+    }
+  ],
+  "limitations": [
+    "Synthetic selfcheck sources; not real evidence."
+  ],
+  "uncertainties": [
+    "No pediatric or mortality evidence was provided; therefore no such claim is made."
+  ]
+}

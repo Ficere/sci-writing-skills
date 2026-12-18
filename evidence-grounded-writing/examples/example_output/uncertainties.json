@@ -1,0 +1,56 @@
+{
+  "schema": "uncertainties/v1",
+  "claims_uncertainties": [
+    "No pediatric or mortality evidence was provided; therefore no such claim is made."
+  ],
+  "conflicts": [
+    {
+      "topic": "consistency of benefit between trial/cohort and the nested case series",
+      "claim_ids": [
+        "C01",
+        "C02",
+        "C04"
+      ],
+      "description": "The trial and cohort report benefit for their endpoints, while the 18-patient nested case series reported no benefit.",
+      "resolution": "Treat the case series as weak inconsistent evidence; its small size and single centre limit inference.",
+      "sources": [
+        {
+          "source_id": "S01",
+          "block": "b0004",
+          "quote": "At 12 weeks, 42% of participants in the fed-batch arm achieved the primary endpoint compared with 28% in the control arm (n = 120)."
+        },
+        {
+          "source_id": "S02",
+          "block": "b0004",
+          "quote": "A nested case series of 18 patients showed no benefit; its small size and single centre limit inference."
+        }
+      ]
+    }
+  ],
+  "claims_not_in_draft": [
+    {
+      "claim_id": "C05",
+      "status": "unsupported",
+      "evidence_gap": "No source enrolled children and no mortality data were reported."
+    }
+  ],
+  "reference_metadata_incomplete": [],
+  "source_parse_issues": [],
+  "language_flags": [
+    {
+      "claim_id": "C05",
+      "rule": "R4_SCOPE",
+      "severity": "warning",
+      "matched": "insufficient",
+      "sentence": "The intervention reduces mortality in children under five.",
+      "suggestion": "Add a caveat/scope qualifier (sample, design, population, replication) to claims graded weak/insufficient."
+    }
+  ],
+  "draft_unmapped_sentences": [
+    "The available evidence is limited by self-reported exposure, single-centre case series, and underpowered subgroup analyses."
+  ],
+  "numeric_facts_missing": 0,
+  "limits": [
+    "Synthetic selfcheck sources; not real evidence."
+  ]
+}

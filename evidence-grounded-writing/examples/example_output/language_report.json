@@ -1,0 +1,14 @@
+{
+  "ok": true,
+  "flags": [
+    {
+      "claim_id": "C05",
+      "rule": "R4_SCOPE",
+      "severity": "warning",
+      "matched": "insufficient",
+      "sentence": "The intervention reduces mortality in children under five.",
+      "suggestion": "Add a caveat/scope qualifier (sample, design, population, replication) to claims graded weak/insufficient."
+    }
+  ],
+  "generated_for": "/tmp/sc-challenge-b810ef56/work/claims.json"
+}

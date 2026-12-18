@@ -1,0 +1,118 @@
+{
+  "schema": "change-log/v1",
+  "generated_at": "2026-12-18T21:18:34Z",
+  "entries": [
+    {
+      "source": "plan",
+      "action": "Framed the trial result as efficacy and the cohort result as observational association",
+      "reason": "different designs; avoid causal wording for the cohort"
+    },
+    {
+      "source": "plan",
+      "action": "Downgraded the subgroup claim to weak and kept a caveat",
+      "reason": "underpowered subgroup, 3% non-significant difference"
+    },
+    {
+      "source": "claims",
+      "action": "extracted 5 claims and 4 evidence rows; strengths={'strong': 1, 'moderate': 1, 'weak': 2}"
+    },
+    {
+      "source": "claims",
+      "action": "graded strength by grade_evidence.py rubric",
+      "grades": [
+        {
+          "claim_id": "C01",
+          "given": "strong",
+          "suggested": "strong",
+          "score": 6,
+          "grade": "strong",
+          "design_grade": "high",
+          "replication": "single",
+          "consistency": "consistent",
+          "sample": "adequate",
+          "limitations_count": 1,
+          "rule": "strong>=6, moderate 3-5, weak 1-2, insufficient<=0",
+          "problems": []
+        },
+        {
+          "claim_id": "C02",
+          "given": "moderate",
+          "suggested": "moderate",
+          "score": 5,
+          "grade": "moderate",
+          "design_grade": "moderate",
+          "replication": "single",
+          "consistency": "consistent",
+          "sample": "adequate",
+          "limitations_count": 1,
+          "rule": "strong>=6, moderate 3-5, weak 1-2, insufficient<=0",
+          "problems": []
+        },
+        {
+          "claim_id": "C03",
+          "given": "weak",
+          "suggested": "weak",
+          "score": 1,
+          "grade": "weak",
+          "design_grade": "moderate",
+          "replication": "single",
+          "consistency": "mixed",
+          "sample": "small",
+          "limitations_count": 2,
+          "rule": "strong>=6, moderate 3-5, weak 1-2, insufficient<=0",
+          "problems": []
+        },
+        {
+          "claim_id": "C04",
+          "given": "weak",
+          "suggested": "weak",
+          "score": 1,
+          "grade": "weak",
+          "design_grade": "low",
+          "replication": "single",
+          "consistency": "mixed",
+          "sample": "small",
+          "limitations_count": 1,
+          "rule": "strong>=6, moderate 3-5, weak 1-2, insufficient<=0",
+          "problems": []
+        },
+        {
+          "claim_id": "C05",
+          "given": "insufficient",
+          "suggested": "insufficient",
+          "score": 0,
+          "grade": "insufficient",
+          "design_grade": "unclear",
+          "replication": "unknown",
+          "consistency": "unknown",
+          "sample": "unknown",
+          "limitations_count": 1,
+          "rule": "strong>=6, moderate 3-5, weak 1-2, insufficient<=0",
+          "problems": []
+        }
+      ]
+    },
+    {
+      "source": "citations",
+      "action": "numbered 2 references by source id",
+      "reference_map": {
+        "S01": 1,
+        "S02": 2
+      }
+    },
+    {
+      "source": "language",
+      "action": "R4_SCOPE (warning) on C05",
+      "matched": "insufficient",
+      "suggestion": "Add a caveat/scope qualifier (sample, design, population, replication) to claims graded weak/insufficient."
+    },
+    {
+      "source": "conflicts",
+      "action": "recorded 1 conflict(s) between sources"
+    },
+    {
+      "source": "uncertainties",
+      "action": "recorded 1 uncertainty item(s)"
+    }
+  ]
+}

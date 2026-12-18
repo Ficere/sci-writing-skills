@@ -1,0 +1,31 @@
+{
+  "ok": true,
+  "errors": [],
+  "warnings": [],
+  "stats": {
+    "words": 132,
+    "word_limit": 132,
+    "strengths": {
+      "strong": 1,
+      "moderate": 1,
+      "weak": 2
+    },
+    "sentences": 7,
+    "substantive_sentences": 5,
+    "mapped_sentences": 4,
+    "mapped_ratio": 0.8,
+    "unmapped_sentences": 1,
+    "references": 2,
+    "markers": [
+      1,
+      2
+    ],
+    "claims_in_draft": 4,
+    "unmapped_examples": [
+      "The available evidence is limited by self-reported exposure, single-centre case series, and underpowered subgroup analyses."
+    ]
+  },
+  "unmapped_sentences": [
+    "The available evidence is limited by self-reported exposure, single-centre case series, and underpowered subgroup analyses."
+  ]
+}
