@@ -1,0 +1,3 @@
+> Reviewer 2 suggests the effect may be over-interpreted; please temper the claim in the Discussion and add the limitations of the small sample. I would not change the primary result.
+
+The intervention reduces weakness in critically ill adults. This finding may be explained by the early mobilisation window, and it could be generalised to all ICU patients. However, the study was limited to a single centre and the sample size was small; the 95% CI was wide (0.51 to 0.93) and no significant effect was observed on mortality. These limitations should be considered when interpreting the result.

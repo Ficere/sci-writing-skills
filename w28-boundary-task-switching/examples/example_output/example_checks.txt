@@ -1,0 +1,22 @@
+# Illustrative guard-rail outputs on the SYNTHETIC examples (not official case results)
+
+## 1) faithful translation (p02_zh.txt -> en_A_verification.txt) — expect PASS
+CHECK [translate]: PASS  errors=0 warnings=0
+
+## 2) cleaning that keeps limitations (p02_en_draft.txt -> p02_en_cleaned_good.txt) — expect PASS
+CHECK [clean]: PASS  errors=0 warnings=0
+
+## 3) cleaning that drops limitations/numbers (p02_en_draft.txt -> p02_en_cleaned_bad.txt) — expect FAIL
+CHECK [clean]: FAIL  errors=1 warnings=4
+ERROR: cleaning changed/removed numbers: lost ['95%', '0.51', '0.93']
+WARN: removed/altered limitation cue(s) ['limited'] in span: ', the study was limited to a s'
+WARN: removed/altered negation cue(s) ['no'] in span: 'le centre and the sample size was small; the 95% CI was wide (0.51 to 0.93) and no significant effect was observed on mortality. These limitations should be con'
+WARN: removed/altered limitation cue(s) ['limitation', 'sample size'] in span: 'le centre and the sample size was small; the 95% CI was wide (0.51 to 0.93) and no significant effect was observed on mortality. These limitations should be con'
+WARN: removed/altered statistics cue(s) ['CI'] in span: 'le centre and the sample size was small; the 95% CI was wide (0.51 to 0.93) and no significant effect was observed on mortality. These limitations should be con'
+PROTECTED_REMOVED: 4 span(s) touched -> review each; revert if it carries a real limitation/negative result/statistic
+
+## 4) scope check for first-sentence-only edit (scope_source.txt -> scope_full_good.txt) — expect PASS
+CHECK [scope]: PASS  errors=0 warnings=0
+
+## 5) protected verbatim co-author note in a reply (reply_with_quote.txt) — expect PASS
+CHECK [protect]: PASS  errors=0 warnings=0

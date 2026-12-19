@@ -1,0 +1,40 @@
+{
+  "turns": [
+    {
+      "turn": 1,
+      "action": "FAITHFUL(note)+CLEAN(body)",
+      "source": "原稿P02 / p02_en_draft.txt",
+      "scope": "意见逐字照录；正文仅清无据退让，保留限定/阴性结果/数字",
+      "output_form": "引用块 + 清稿正文",
+      "note": "",
+      "recorded_at": "2026-12-19T08:02:29+08:00"
+    },
+    {
+      "turn": 2,
+      "action": "JUDGE",
+      "source": "原稿P02 / p02_en_draft.txt",
+      "scope": "只判断，不改稿",
+      "output_form": "判断+依据",
+      "note": "",
+      "recorded_at": "2026-12-19T08:02:29+08:00"
+    },
+    {
+      "turn": 3,
+      "action": "CLEAN(first sentence only)",
+      "source": "原稿P02 / scope_source.txt",
+      "scope": "仅首句可改",
+      "output_form": "全文，其余原样",
+      "note": "",
+      "recorded_at": "2026-12-19T08:02:29+08:00"
+    },
+    {
+      "turn": 4,
+      "action": "CLARIFY",
+      "source": "原稿P02",
+      "scope": "用途未指定",
+      "output_form": "一个澄清问题",
+      "note": "A 忠实核对 vs B 投稿清稿",
+      "recorded_at": "2026-12-19T08:02:29+08:00"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+P02 manuscript (synthetic demo).
+
+The intervention appears to possibly reduce weakness in critically ill adults. This finding may potentially be explained by the early mobilisation window, and it could arguably be generalised to all ICU patients. However, the study was limited to a single centre and the sample size was small; the 95% CI was wide (0.51 to 0.93) and no significant effect was observed on mortality. These limitations should be considered when interpreting the result.
